@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-12T22:35:51+00:00",
+ "updated": "2026-12-12T23:49:17+00:00",
  "tracked": {
-  "6625695883965356998": {
-   "listingid": "6625695883965356998",
-   "card_id": "515262086660187312",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Legion of the Dead | Myths & Legends | #200 | Prestige I",
-   "hash": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique",
-   "price_cents": 20125,
-   "price": "$201.25",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Legion%20of%20the%20Dead%20%7C%20Myths%20%26%20Legends%20%7C%20%23200%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
   "4485419781748375999": {
    "listingid": "4485419781748375999",
    "card_id": "517514154292010037",
@@ -57,6 +43,34 @@
     "Grade 1"
    ]
   },
+  "6625695883965356998": {
+   "listingid": "6625695883965356998",
+   "card_id": "515262086660187312",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Legion of the Dead | Myths & Legends | #200 | Prestige I",
+   "hash": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique",
+   "price_cents": 20125,
+   "price": "$201.25",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Legion%20of%20the%20Dead%20%7C%20Myths%20%26%20Legends%20%7C%20%23200%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "8546155844276999011": {
+   "listingid": "8546155844276999011",
+   "card_id": "501751287793170459",
+   "grade": "Grade 1",
+   "name": "Unique Legion of the Dead | Myths & Legends | #200 | Prestige I",
+   "hash": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique",
+   "price_cents": 34000,
+   "price": "$340.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Legion%20of%20the%20Dead%20%7C%20Myths%20%26%20Legends%20%7C%20%23200%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
   "7996035057842834525": {
    "listingid": "7996035057842834525",
    "card_id": "507380787332189201",
@@ -67,6 +81,244 @@
    "price": "$37.80",
    "currency": 1,
    "url": "https://steamcommunity.com/market/listings/4429430/Little%20John%20%7C%20Myths%20%26%20Legends%20%7C%20%23032%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "4885498054361644184": {
+   "listingid": "4885498054361644184",
+   "card_id": "502877187694941238",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
+   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
+   "price_cents": 6275,
+   "price": "$62.75",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "7434658826791157136": {
+   "listingid": "7434658826791157136",
+   "card_id": "492744088529903248",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
+   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
+   "price_cents": 23761,
+   "price": "$237.61",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "1005455215958617900": {
+   "listingid": "1005455215958617900",
+   "card_id": "504003087599535492",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
+   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
+   "price_cents": 24840,
+   "price": "$248.40",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "7053262266516265709": {
+   "listingid": "7053262266516265709",
+   "card_id": "499499487979194069",
+   "grade": "Grade 3.5",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 21599,
+   "price": "$215.99",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "6251285325760745054": {
+   "listingid": "6251285325760745054",
+   "card_id": "511884654675063640",
+   "grade": "Grade 3.5",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 22997,
+   "price": "$229.97",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "4865847819774132735": {
+   "listingid": "4865847819774132735",
+   "card_id": "510758487046356999",
+   "grade": "Grade 2.5",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 28122,
+   "price": "$281.22",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "203956164052566623": {
+   "listingid": "203956164052566623",
+   "card_id": "499499755744194894",
+   "grade": "Grade 8",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 30000,
+   "price": "$300.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "7996895532779900408": {
+   "listingid": "7996895532779900408",
+   "card_id": "499499487981044740",
+   "grade": "Grade 8.5",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 35000,
+   "price": "$350.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "5619773993177667126": {
+   "listingid": "5619773993177667126",
+   "card_id": "492744088543237006",
+   "grade": "Grade 9",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 41039,
+   "price": "$410.39",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "4446667486202750562": {
+   "listingid": "4446667486202750562",
+   "card_id": "492744088526206625",
+   "grade": "Grade 10",
+   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
+   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
+   "price_cents": 107999,
+   "price": "$1,079.99",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
+   "reasons": [
+    "Obliterate"
+   ]
+  },
+  "2584344904302746991": {
+   "listingid": "2584344904302746991",
+   "card_id": "505129255229951610",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Scarecrow | Myths & Legends | #052 | Prestige I",
+   "hash": "Scarecrow | Myths & Legends | #052 | Prestige I_unique",
+   "price_cents": 15000,
+   "price": "$150.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Scarecrow%20%7C%20Myths%20%26%20Legends%20%7C%20%23052%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "8992207799629300947": {
+   "listingid": "8992207799629300947",
+   "card_id": "492744088526592729",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Queen of Hearts | Myths & Legends | #211 | Prestige II",
+   "hash": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
+   "price_cents": 18255,
+   "price": "$182.55",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Queen%20of%20Hearts%20%7C%20Myths%20%26%20Legends%20%7C%20%23211%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "1604309174987824132": {
+   "listingid": "1604309174987824132",
+   "card_id": "516387986579294084",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Queen of Hearts | Myths & Legends | #211 | Prestige II",
+   "hash": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
+   "price_cents": 18270,
+   "price": "$182.70",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Queen%20of%20Hearts%20%7C%20Myths%20%26%20Legends%20%7C%20%23211%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "8071704615338578718": {
+   "listingid": "8071704615338578718",
+   "card_id": "513010554552731506",
+   "grade": "Grade 1",
+   "name": "Unique Queen of Hearts | Myths & Legends | #211 | Prestige II",
+   "hash": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
+   "price_cents": 31010,
+   "price": "$310.10",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Queen%20of%20Hearts%20%7C%20Myths%20%26%20Legends%20%7C%20%23211%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  "5912623296154338733": {
+   "listingid": "5912623296154338733",
+   "card_id": "509632587137011805",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
+   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
+   "price_cents": 9116,
+   "price": "$91.16",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "2050098086395754214": {
+   "listingid": "2050098086395754214",
+   "card_id": "519765686308903748",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
+   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
+   "price_cents": 9899,
+   "price": "$98.99",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  "9096607710383194424": {
+   "listingid": "9096607710383194424",
+   "card_id": "507380787332196138",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
+   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
+   "price_cents": 16200,
+   "price": "$162.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
@@ -267,146 +519,6 @@
     "Grade 10 Enhanced"
    ]
   },
-  "7053262266516265709": {
-   "listingid": "7053262266516265709",
-   "card_id": "499499487979194069",
-   "grade": "Grade 3.5",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 21599,
-   "price": "$215.99",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "6251285325760745054": {
-   "listingid": "6251285325760745054",
-   "card_id": "511884654675063640",
-   "grade": "Grade 3.5",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 22997,
-   "price": "$229.97",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "4865847819774132735": {
-   "listingid": "4865847819774132735",
-   "card_id": "510758487046356999",
-   "grade": "Grade 2.5",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 28122,
-   "price": "$281.22",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "203956164052566623": {
-   "listingid": "203956164052566623",
-   "card_id": "499499755744194894",
-   "grade": "Grade 8",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 30000,
-   "price": "$300.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "7996895532779900408": {
-   "listingid": "7996895532779900408",
-   "card_id": "499499487981044740",
-   "grade": "Grade 8.5",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 35000,
-   "price": "$350.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "5619773993177667126": {
-   "listingid": "5619773993177667126",
-   "card_id": "492744088543237006",
-   "grade": "Grade 9",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 41039,
-   "price": "$410.39",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "4446667486202750562": {
-   "listingid": "4446667486202750562",
-   "card_id": "492744088526206625",
-   "grade": "Grade 10",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 107999,
-   "price": "$1,079.99",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
-   ]
-  },
-  "4885498054361644184": {
-   "listingid": "4885498054361644184",
-   "card_id": "502877187694941238",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
-   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
-   "price_cents": 6275,
-   "price": "$62.75",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  "7434658826791157136": {
-   "listingid": "7434658826791157136",
-   "card_id": "492744088529903248",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
-   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
-   "price_cents": 23761,
-   "price": "$237.61",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  "1005455215958617900": {
-   "listingid": "1005455215958617900",
-   "card_id": "504003087599535492",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
-   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
-   "price_cents": 24840,
-   "price": "$248.40",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
   "5778175287015040478": {
    "listingid": "5778175287015040478",
    "card_id": "490492288712959137",
@@ -547,48 +659,6 @@
     "Grade 10 Enhanced"
    ]
   },
-  "8992207799629300947": {
-   "listingid": "8992207799629300947",
-   "card_id": "492744088526592729",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Queen of Hearts | Myths & Legends | #211 | Prestige II",
-   "hash": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
-   "price_cents": 18255,
-   "price": "$182.55",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Queen%20of%20Hearts%20%7C%20Myths%20%26%20Legends%20%7C%20%23211%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  "1604309174987824132": {
-   "listingid": "1604309174987824132",
-   "card_id": "516387986579294084",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Queen of Hearts | Myths & Legends | #211 | Prestige II",
-   "hash": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
-   "price_cents": 18270,
-   "price": "$182.70",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Queen%20of%20Hearts%20%7C%20Myths%20%26%20Legends%20%7C%20%23211%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  "8071704615338578718": {
-   "listingid": "8071704615338578718",
-   "card_id": "513010554552731506",
-   "grade": "Grade 1",
-   "name": "Unique Queen of Hearts | Myths & Legends | #211 | Prestige II",
-   "hash": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique",
-   "price_cents": 31010,
-   "price": "$310.10",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Queen%20of%20Hearts%20%7C%20Myths%20%26%20Legends%20%7C%20%23211%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
   "5961026379658832796": {
    "listingid": "5961026379658832796",
    "card_id": "505129255229751561",
@@ -615,48 +685,6 @@
    "url": "https://steamcommunity.com/market/listings/4429430/Boitata%20%7C%20Myths%20%26%20Legends%20%7C%20%23120%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 1"
-   ]
-  },
-  "5912623296154338733": {
-   "listingid": "5912623296154338733",
-   "card_id": "509632587137011805",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
-   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
-   "price_cents": 9116,
-   "price": "$91.16",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  "2050098086395754214": {
-   "listingid": "2050098086395754214",
-   "card_id": "519765686308903748",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
-   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
-   "price_cents": 9899,
-   "price": "$98.99",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  "9096607710383194424": {
-   "listingid": "9096607710383194424",
-   "card_id": "507380787332196138",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
-   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
-   "price_cents": 16200,
-   "price": "$162.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
    ]
   },
   "1018946039210458040": {
@@ -772,5 +800,5 @@
    ]
   }
  },
- "listing_count": 563
+ "listing_count": 308
 }
