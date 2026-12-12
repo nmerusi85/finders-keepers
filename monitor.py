@@ -16,6 +16,12 @@ STATE = os.path.join(HERE, "state.json")
 if "--state" in sys.argv:
     STATE = sys.argv[sys.argv.index("--state") + 1]
 
+START = time.time()
+BUDGET = float(os.environ.get("TIME_BUDGET_SEC", "1080"))  # 18 min, poi chiude e salva
+
+def log(msg):
+    print(f"[{time.time()-START:5.0f}s] {msg}", file=sys.stderr, flush=True)
+
 def get(url, tries=4):
     for i in range(tries):
         req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en"})
@@ -24,7 +30,8 @@ def get(url, tries=4):
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code == 429 and i < tries - 1:
-                time.sleep(60 * (i + 1)); continue
+                log(f"429 troppe richieste da Steam, attendo {30*(i+1)}s")
+                time.sleep(30 * (i + 1)); continue
             raise
         except Exception:
             if i < tries - 1:
@@ -163,8 +170,13 @@ def main():
     if total > len(types):
         warnings.append(f"Ci sono {total} tipi di carta ma ne ho letti {len(types)}")
     current, errors = {}, []
-    for h, n in types:
+    log(f"{len(types)} tipi di carta da controllare")
+    for idx, (h, n) in enumerate(types, 1):
+        if time.time() - START > BUDGET:
+            errors.append(f"{h}: saltata per limite di tempo")
+            continue
         time.sleep(DELAY)
+        log(f"{idx}/{len(types)} {h} ({n} inserzioni)")
         try:
             ls, total_n = listings_for(h, n)
             if len(ls) < total_n:
