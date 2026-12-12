@@ -2,7 +2,7 @@ name: Steam Origins TCG monitor
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # ogni 15 minuti (GitHub può ritardare di qualche minuto)
+    - cron: "7,37 * * * *"    # ogni 30 minuti (GitHub può ritardare di qualche minuto)
   workflow_dispatch: {}       # pulsante "Run workflow" per lanciarlo a mano
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
