@@ -24,6 +24,14 @@ if "--state" in sys.argv:
 DRY = "--dry-run" in sys.argv
 PREVIEW = os.environ.get("PREVIEW_FILE", "preview.txt")
 
+CONFIG = os.path.join(HERE, "config.json")   # facoltativo: {"DISCORD_WEBHOOK": "...", ...}
+
+def webhook(name):
+    v = os.environ.get(name, "").strip()
+    if not v and os.path.exists(CONFIG):
+        v = (json.load(open(CONFIG, encoding="utf-8")).get(name) or "").strip()
+    return v
+
 START = time.time()
 BUDGET = float(os.environ.get("TIME_BUDGET_SEC", "1080"))  # 18 min, poi chiude e salva
 
@@ -182,7 +190,7 @@ def post(url, content):
     if not url:
         return "nessun webhook"
     body = json.dumps({"content": content, "username": "Origins TCG Monitor",
-                       "allowed_mentions": {"parse": []}}).encode()
+                       "allowed_mentions": {"parse": []}, "flags": 4}).encode()
     for i in range(3):
         req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
                                                               "User-Agent": UA})
@@ -198,12 +206,12 @@ def send_blocks(url, header, lines, codeblock=True):
     """Invia le righe spezzandole in messaggi sotto il limite di 2000 caratteri di Discord."""
     groups, cur, size = [], [], len(header) + 10
     for ln in lines:
-        if cur and size + len(ln) + 1 > 1850:
+        if cur and size + len(ln) + 1 > 1900:
             groups.append(cur); cur, size = [], 10
         cur.append(ln); size += len(ln) + 1
     if cur: groups.append(cur)
     msgs = [("```\n" + "\n".join(g) + "\n```") if codeblock else "\n".join(g) for g in groups]
-    if not msgs: msgs = ["```\n(nessuna carta)\n```"]
+    if not msgs: msgs = ["(nessuna carta)"]
     msgs[0] = header + "\n" + msgs[0]
     res = "ok"
     for m in msgs:
@@ -220,7 +228,8 @@ PNAME = {1: "P.I", 2: "P.II", 3: "P.III", 4: "P.IV", 5: "P.V"}
 MARK = {"new": "🟢", "mod": "🟡", None: "⚪", "gone": "🔴"}
 
 def line(x, st, extra=""):
-    return f"{MARK[st]} {usd(x['c']):>9}  {gtxt(x):<5} {PNAME.get(x['p'], ''):<5} {x['n']}{extra}"
+    col = f"{usd(x['c']):>9}  {gtxt(x):<5} {PNAME.get(x['p'], ''):<5}"
+    return f"{MARK[st]} `{col}` [{x['n']}](<{url_of(x)}>){extra}"
 
 def recap(url, title, items, status, oldp, gone, baseline, now_local):
     st = {} if baseline else status
@@ -233,12 +242,11 @@ def recap(url, title, items, status, oldp, gone, baseline, now_local):
         s = st.get(x["id"])
         lines.append(line(x, s, f"  (era {usd(oldp[x['id']])})" if s == "mod" else ""))
     if gone:
-        lines.append("")
-        lines.append("—— tolte / vendute ——")
+        lines.append("**—— tolte / vendute ——**")
         lines += [line(x, "gone") for x in sorted(gone, key=lambda x: x["c"])]
     head = (f"**{title}** · {now_local} · {len(items)} carte in vendita\n"
             f"🟢 nuove {n_new} · 🟡 prezzo cambiato {n_mod} · 🔴 tolte/vendute {len(gone)}")
-    return send_blocks(url, head, lines)
+    return send_blocks(url, head, lines, codeblock=False)
 
 def alert_text(x, kind, reasons, old=None):
     head = "🆕 **Nuova**" if kind == "new" else f"💲 **Prezzo sceso** ({usd(old)} → {usd(x['c'])})"
@@ -290,7 +298,7 @@ def main():
     alerts.sort(key=lambda a: a[0])
     res = {"avvisi": "nessun avviso"}
     if alerts:
-        res["avvisi"] = send_blocks(os.environ.get("DISCORD_WEBHOOK", ""),
+        res["avvisi"] = send_blocks(webhook("DISCORD_WEBHOOK"),
                                     "**Steam Market — Origins TCG · avvisi**",
                                     [a[1] for a in alerts], codeblock=False)
 
@@ -299,9 +307,9 @@ def main():
     now_local = datetime.datetime.now(rome).strftime("%d/%m %H:%M")
     top = [x for x in cur.values() if in_top(x)]
     low = [x for x in cur.values() if in_low(x)]
-    res["recap_top"] = recap(os.environ.get("DISCORD_WEBHOOK_TOP", ""), "Recap Grade 10 Enhanced + Grade 1",
+    res["recap_top"] = recap(webhook("DISCORD_WEBHOOK_TOP"), "Recap Grade 10 Enhanced + Grade 1",
                              top, status, oldp, [x for x in gone if in_top(x)], baseline, now_local)
-    res["recap_low"] = recap(os.environ.get("DISCORD_WEBHOOK_LOW", ""), "Recap Grade 1.5 – 2.5",
+    res["recap_low"] = recap(webhook("DISCORD_WEBHOOK_LOW"), "Recap Grade 1.5 – 2.5",
                              low, status, oldp, [x for x in gone if in_low(x)], baseline, now_local)
 
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
