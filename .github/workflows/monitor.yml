@@ -24,7 +24,9 @@ jobs:
       - name: Controlla il market
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        run: python3 monitor.py > last_run.json; cat last_run.json | python3 -c "import json,sys; d=json.load(sys.stdin); print('eventi:', len(d['events']), '| discord:', d['discord'], '| errori:', d['errors'])"
+          DISCORD_WEBHOOK_TOP: ${{ secrets.DISCORD_WEBHOOK_TOP }}
+          DISCORD_WEBHOOK_LOW: ${{ secrets.DISCORD_WEBHOOK_LOW }}
+        run: python3 monitor.py > last_run.json; cat last_run.json
       - name: Salva lo stato
         run: |
           git config user.name "steam-monitor"
