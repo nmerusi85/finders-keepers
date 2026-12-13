@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-"""Monitor Steam Market - Origins Trading Card Game (appid 4429430).
-Segnala: nuove inserzioni con grade "Grade 10 Enhanced" o grade 1, cambi di prezzo
-(Steam non permette di modificare il prezzo: un cambio = stessa carta (Id) rimessa
-in vendita a un prezzo diverso), e ogni nuova inserzione di "Obliterate".
-Uso: python3 monitor.py [--state PATH]   -> stampa JSON con eventi su stdout.
+"""Monitor Steam Market - Origins Trading Card Game (appid 4429430), solo carte Prestige.
+
+Tre canali Discord (URL dei webhook nelle variabili d'ambiente / Secrets GitHub):
+  DISCORD_WEBHOOK       avvisi: nuove inserzioni (o cali di prezzo) che rientrano nelle soglie
+  DISCORD_WEBHOOK_TOP   recap di tutte le Grade 10 Enhanced e Grade 1, prezzo crescente
+  DISCORD_WEBHOOK_LOW   recap di tutte le Grade 1.5 - 2.5, prezzo crescente
+I recap vengono inviati solo quando nel loro elenco c'e' qualcosa di nuovo, modificato o tolto.
+Prezzi in USD: Steam senza login mostra solo i dollari.
+
+Uso: python3 monitor.py [--state PATH] [--dry-run]  -> stampa un riepilogo JSON su stdout.
+     Con --dry-run non invia nulla, non salva lo stato e scrive i messaggi in preview.txt.
 """
 import json, re, sys, time, html, urllib.request, urllib.parse, urllib.error, os, datetime
 
@@ -15,10 +21,41 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state.json")
 if "--state" in sys.argv:
     STATE = sys.argv[sys.argv.index("--state") + 1]
+DRY = "--dry-run" in sys.argv
+PREVIEW = os.environ.get("PREVIEW_FILE", "preview.txt")
 
 START = time.time()
 BUDGET = float(os.environ.get("TIME_BUDGET_SEC", "1080"))  # 18 min, poi chiude e salva
 
+# Un cambio prezzo conta solo sopra questa soglia: sotto e' il cambio valuta (EUR->USD ecc.)
+MIN_CHANGE = 0.03
+
+# ---------------- soglie del canale avvisi (prezzi in USD, in centesimi) ----------------
+def alert_reasons(x, is_new):
+    """Motivi per cui una inserzione va segnalata nel canale avvisi."""
+    r = []
+    g, enh, p, c = x["g"], x["enh"], x["p"], x["c"]
+    if g is None:
+        return r
+    if g == 1.0 and c < 100_00:
+        r.append("Grade 1 sotto $100")
+    if g == 10.0 and enh:
+        if p == 1 and c < 20_00: r.append("P.I G10 Enhanced sotto $20")
+        if p == 2 and c < 60_00: r.append("P.II G10 Enhanced sotto $60")
+        if p == 3 and c < 100_00: r.append("P.III G10 Enhanced sotto $100")
+    if p == 4 and is_new:
+        r.append("nuova Prestige IV")
+    if 1.5 <= g <= 2.5 and c < 3_00:
+        r.append("Grade 1.5-2.5 sotto $3")
+    return r
+
+def in_top(x):   # recap canale TOP
+    return x["g"] is not None and ((x["g"] == 10.0 and x["enh"]) or x["g"] == 1.0)
+
+def in_low(x):   # recap canale LOW
+    return x["g"] is not None and 1.5 <= x["g"] <= 2.5
+
+# ---------------- lettura Steam ----------------
 def log(msg):
     print(f"[{time.time()-START:5.0f}s] {msg}", file=sys.stderr, flush=True)
 
@@ -51,26 +88,40 @@ def find(qs, key):
     return None
 
 def card_types():
-    url = f"{BASE}/search?appid={APPID}&count=100&q=Unique"
-    data = find(queries(get(url)), "market_search")
-    p = data["pages"][0]
-    return p["total_count"], [(r["strHash"], r["cSellOrders"]) for r in p["results"]]
+    url = f"{BASE}/search?appid={APPID}&count=100&q=Prestige"
+    p = find(queries(get(url)), "market_search")["pages"][0]
+    types = [(r["strHash"], r["cSellOrders"]) for r in p["results"] if "Prestige" in r["strHash"]]
+    return p["total_count"], types
+
+ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5}
+
+def short_name(hashname):
+    n = hashname.replace("_unique", "").replace(" | Myths & Legends", "")
+    n = re.sub(r"\s*\|\s*Prestige\s+[IVX]+", "", n)
+    return n.replace(" | ", " ")
+
+def prestige(hashname):
+    pm = re.search(r"Prestige\s+(IV|III|II|I|V)(?![IVX])", hashname)
+    return ROMAN.get(pm.group(1)) if pm else None
 
 def parse_listing(l, hashname):
     d = l["description"]
     grade = card_id = None
     for desc in d.get("descriptions", []):
         v = desc.get("value", "")
-        g = re.search(r"grade:\s*([^\n<]+)", v)
-        if g: grade = html.unescape(g.group(1)).strip()
-        c = re.search(r"Id:\s*(\d+)", v)
-        if c and not card_id: card_id = c.group(1)
-    cents = int(l.get("unPrice", 0)) + int(l.get("unFee", 0))
+        gm = re.search(r"grade:\s*([^\n<]+)", v)
+        if gm: grade = html.unescape(gm.group(1)).strip()
+        cm = re.search(r"Id:\s*(\d+)", v)
+        if cm and not card_id: card_id = cm.group(1)
+    g, enh = None, False
+    if grade:
+        m = re.search(r"Grade\s+(\d+(?:\.\d+)?)", grade, re.I)
+        g = float(m.group(1)) if m else None
+        enh = "enhanced" in grade.lower()
     return {
-        "listingid": l["listingid"], "card_id": card_id, "grade": grade,
-        "name": d.get("market_name") or d.get("name"), "hash": hashname,
-        "price_cents": cents, "price": l.get("strSubtotal"), "currency": l.get("eCurrency"),
-        "url": f"{BASE}/listings/{APPID}/" + urllib.parse.quote(hashname),
+        "id": l["listingid"], "card": card_id, "h": hashname, "n": short_name(hashname),
+        "p": prestige(hashname), "grade": grade, "g": g, "enh": enh,
+        "c": int(l.get("unPrice", 0)) + int(l.get("unFee", 0)),
     }
 
 def listings_page(hashname, start):
@@ -78,152 +129,193 @@ def listings_page(hashname, start):
     if start:
         url += f"?start={start}&count=100"
     for attempt in range(3):
-        data = find(queries(get(url)), "market_item_search")
-        pages = (data or {}).get("pages") or []
-        if pages and pages[0].get("listings"):
-            return pages[0]
-        if pages and pages[0].get("total_count", 1) == 0:
+        pages = (find(queries(get(url)), "market_item_search") or {}).get("pages") or []
+        if pages and (pages[0].get("listings") or pages[0].get("total_count", 1) == 0):
             return pages[0]
         time.sleep(DELAY * 3)
-    raise RuntimeError(f"nessun dato a start={start} (Steam non ha restituito le inserzioni)")
+    raise RuntimeError(f"nessun dato a start={start}")
 
-def listings_for(hashname, expected):
+def listings_for(hashname):
     out, start = [], 0
     while True:
         p = listings_page(hashname, start)
         ls = p.get("listings", [])
         out += [parse_listing(l, hashname) for l in ls]
         if not p.get("more") or not ls or len(out) >= 500:
-            return out, p.get("total_count", len(out))
+            return out
         start += len(ls)
         time.sleep(DELAY)
 
-def grade_kind(g):
-    if not g: return None
-    if re.fullmatch(r"Grade 10 Enhanced", g, re.I): return "Grade 10 Enhanced"
-    m = re.fullmatch(r"Grade\s+(\d+(?:\.\d+)?)(.*)", g, re.I)
-    if m and float(m.group(1)) == 1.0: return g
-    return None
+# ---------------- confronto con il giro precedente ----------------
+def url_of(x):
+    return f"{BASE}/listings/{APPID}/" + urllib.parse.quote(x["h"])
 
-# Steam (senza login) restituisce solo prezzi convertiti in USD e non la valuta
-# originale del venditore: le inserzioni in EUR/GBP/... oscillano di qualche
-# decimo di % a ogni giro solo per il cambio. Segnaliamo quindi un cambio prezzo
-# solo se supera la soglia (i movimenti di cambio orari restano sotto l'1%).
-MIN_CHANGE = 0.03
+def usd(c):
+    return f"${c/100:,.2f}"
 
-def real_change(old, new, same_listing):
+def changed(old, new):
     return abs(new - old) / max(old, 1) >= MIN_CHANGE
 
-def tracked_reasons(x):
-    r = []
-    gk = grade_kind(x["grade"])
-    if gk: r.append(gk)
-    if "obliterate" in (x["name"] or "").lower(): r.append("Obliterate")
-    return r
+def diff(prev, cur, failed):
+    """Per ogni inserzione attuale: 'new' | 'mod' (con prezzo precedente) | None. Piu' le tolte."""
+    prev_card = {v["card"]: v for v in prev.values() if v.get("card")}
+    status, oldp = {}, {}
+    for k, v in cur.items():
+        o = prev.get(k) or (prev_card.get(v["card"]) if v.get("card") else None)
+        if o is None:
+            status[k] = "new"
+        elif changed(o["c"], v["c"]):
+            status[k], oldp[k] = "mod", o["c"]
+        else:
+            status[k] = None
+    cur_cards = {v["card"] for v in cur.values() if v.get("card")}
+    gone = [v for k, v in prev.items()
+            if k not in cur and v.get("card") not in cur_cards and v["h"] not in failed]
+    return status, oldp, gone
 
-WEBHOOK_FILE = os.path.join(HERE, "discord_webhook.txt")
-
-def fmt_event(e):
-    why = ", ".join(e.get("reasons", []))
-    name = (e["name"] or "").replace("Unique ", "")
-    if e["type"] == "new":
-        head = f"🆕 **Nuova inserzione** ({why})"
-        price = e["price"]
-    elif e["type"] == "price_change":
-        head = f"💲 **Cambio prezzo** ({why})"
-        price = f"{e['old_price']} → {e['price']}"
-    else:
-        head = f"❌ Venduta/ritirata ({why})"
-        price = e["price"]
-    return f"{head}\n{name} — {e['grade']} — **{price}**\n<{e['url']}>"
-
-def discord(text):
-    url = os.environ.get("DISCORD_WEBHOOK", "").strip()
-    if not url and os.path.exists(WEBHOOK_FILE):
-        url = open(WEBHOOK_FILE).read().strip()
+# ---------------- Discord ----------------
+def post(url, content):
+    if DRY:
+        with open(PREVIEW, "a") as f:
+            f.write(content + "\n\n========\n\n")
+        return "dry-run"
     if not url:
         return "nessun webhook"
-    chunks, cur = [], ""
-    for block in text.split("\n\n"):
-        if len(cur) + len(block) + 2 > 1900:
-            chunks.append(cur); cur = ""
-        cur += block + "\n\n"
-    if cur.strip(): chunks.append(cur)
-    for c in chunks:
-        req = urllib.request.Request(url, data=json.dumps({"content": c, "username": "Origins TCG Monitor"}).encode(),
-                                     headers={"Content-Type": "application/json", "User-Agent": UA})
-        urllib.request.urlopen(req, timeout=30).read()
-        time.sleep(1)
-    return "ok"
+    body = json.dumps({"content": content, "username": "Origins TCG Monitor",
+                       "allowed_mentions": {"parse": []}}).encode()
+    for i in range(3):
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+                                                              "User-Agent": UA})
+        try:
+            urllib.request.urlopen(req, timeout=30).read(); time.sleep(1.2); return "ok"
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(5); continue
+            return f"errore Discord {e.code}"
+    return "errore Discord 429"
 
-def notify(events):
-    order = {"new": 0, "price_change": 1, "gone": 2}
-    evs = sorted(events, key=lambda e: order[e["type"]])
-    return discord("**Steam Market — Origins TCG**\n\n" + "\n\n".join(fmt_event(e) for e in evs))
+def send_blocks(url, header, lines, codeblock=True):
+    """Invia le righe spezzandole in messaggi sotto il limite di 2000 caratteri di Discord."""
+    groups, cur, size = [], [], len(header) + 10
+    for ln in lines:
+        if cur and size + len(ln) + 1 > 1850:
+            groups.append(cur); cur, size = [], 10
+        cur.append(ln); size += len(ln) + 1
+    if cur: groups.append(cur)
+    msgs = [("```\n" + "\n".join(g) + "\n```") if codeblock else "\n".join(g) for g in groups]
+    if not msgs: msgs = ["```\n(nessuna carta)\n```"]
+    msgs[0] = header + "\n" + msgs[0]
+    res = "ok"
+    for m in msgs:
+        r = post(url, m)
+        if r != "ok": res = r
+    return res
 
+def gtxt(x):
+    if x["g"] is None: return "?"
+    v = f"{x['g']:g}"
+    return f"G{v}E" if x["enh"] else f"G{v}"
+
+PNAME = {1: "P.I", 2: "P.II", 3: "P.III", 4: "P.IV", 5: "P.V"}
+MARK = {"new": "🟢", "mod": "🟡", None: "⚪", "gone": "🔴"}
+
+def line(x, st, extra=""):
+    return f"{MARK[st]} {usd(x['c']):>9}  {gtxt(x):<5} {PNAME.get(x['p'], ''):<5} {x['n']}{extra}"
+
+def recap(url, title, items, status, oldp, gone, baseline, now_local):
+    st = {} if baseline else status
+    n_new = sum(1 for x in items if st.get(x["id"]) == "new")
+    n_mod = sum(1 for x in items if st.get(x["id"]) == "mod")
+    if not baseline and not (n_new or n_mod or gone):
+        return "nessun cambiamento"
+    lines = []
+    for x in sorted(items, key=lambda x: x["c"]):
+        s = st.get(x["id"])
+        lines.append(line(x, s, f"  (era {usd(oldp[x['id']])})" if s == "mod" else ""))
+    if gone:
+        lines.append("")
+        lines.append("—— tolte / vendute ——")
+        lines += [line(x, "gone") for x in sorted(gone, key=lambda x: x["c"])]
+    head = (f"**{title}** · {now_local} · {len(items)} carte in vendita\n"
+            f"🟢 nuove {n_new} · 🟡 prezzo cambiato {n_mod} · 🔴 tolte/vendute {len(gone)}")
+    return send_blocks(url, head, lines)
+
+def alert_text(x, kind, reasons, old=None):
+    head = "🆕 **Nuova**" if kind == "new" else f"💲 **Prezzo sceso** ({usd(old)} → {usd(x['c'])})"
+    return (f"{head} · {', '.join(reasons)}\n{x['n']} {PNAME.get(x['p'], '')} — {x['grade']} — "
+            f"**{usd(x['c'])}**\n<{url_of(x)}>\n")
+
+# ---------------- main ----------------
 def main():
-    if "--test-discord" in sys.argv:
-        print(discord("✅ Test: il monitor Steam Origins TCG è collegato a questo canale.")); return
-    prev = json.load(open(STATE)) if os.path.exists(STATE) else None
+    raw = json.load(open(STATE)) if os.path.exists(STATE) else {}
+    prev = raw.get("listings")          # None = primo giro con questo formato
+    baseline = prev is None
+    prev = prev or {}
+    for v in prev.values():
+        v["p"] = prestige(v["h"])
+
     total, types = card_types()
-    warnings = []
-    if total > len(types):
-        warnings.append(f"Ci sono {total} tipi di carta ma ne ho letti {len(types)}")
-    current, errors = {}, []
-    log(f"{len(types)} tipi di carta da controllare")
+    log(f"{len(types)} tipi di carta Prestige da controllare")
+    cur, errors, failed = {}, [], set()
     for idx, (h, n) in enumerate(types, 1):
         if time.time() - START > BUDGET:
-            errors.append(f"{h}: saltata per limite di tempo")
-            continue
+            errors.append(f"{h}: saltata per limite di tempo"); failed.add(h); continue
         time.sleep(DELAY)
         log(f"{idx}/{len(types)} {h} ({n} inserzioni)")
         try:
-            ls, total_n = listings_for(h, n)
-            if len(ls) < total_n:
-                warnings.append(f"{h}: lette {len(ls)} inserzioni su {total_n}")
-            for x in ls:
-                current[x["listingid"]] = x
+            for x in listings_for(h):
+                cur[x["id"]] = x
         except Exception as e:
-            errors.append(f"{h}: {e}")
-    tracked = {k: v | {"reasons": tracked_reasons(v)} for k, v in current.items() if tracked_reasons(v)}
-    failed = {e.split(": ")[0] for e in errors}
-    if prev is not None:  # carte non lette per errore: mantieni lo stato precedente
-        for k, v in prev.get("tracked", {}).items():
-            if v["hash"] in failed and k not in tracked:
-                tracked[k] = v
-    events = []
-    if prev is not None:
-        pt = prev.get("tracked", {})
-        prev_by_card = {v["card_id"]: v for v in pt.values() if v.get("card_id")}
-        cur_cards = {v["card_id"] for v in tracked.values() if v.get("card_id")}
-        for k, v in tracked.items():
-            if v["hash"] in failed:
-                continue
-            if k in pt:
-                if real_change(pt[k]["price_cents"], v["price_cents"], True):
-                    events.append({"type": "price_change", "old_price": pt[k]["price"], **v})
-            elif v.get("card_id") in prev_by_card:
-                o = prev_by_card[v["card_id"]]
-                if real_change(o["price_cents"], v["price_cents"], False):
-                    events.append({"type": "price_change", "old_price": o["price"], **v})
-            else:
-                events.append({"type": "new", **v})
-        for k, v in pt.items():
-            if k not in tracked and v.get("card_id") not in cur_cards and v["hash"] not in failed:
-                events.append({"type": "gone", **v})
-    discord_status = None
-    if events:
-        try:
-            discord_status = notify(events)
-        except Exception as ex:
-            discord_status = f"errore: {ex}"
+            errors.append(f"{h}: {e}"); failed.add(h)
+    # carte non lette: tengo lo stato precedente, cosi' non risultano ne' nuove ne' tolte
+    for k, v in prev.items():
+        if v["h"] in failed and k not in cur:
+            cur[k] = v
+
+    if baseline:
+        status, oldp, gone = {k: None for k in cur}, {}, []
+    else:
+        status, oldp, gone = diff(prev, cur, failed)
+
+    # ---- canale avvisi: nuove che rientrano nelle soglie, o scese di prezzo sotto soglia
+    alerts = []
+    for k, x in cur.items():
+        st = status.get(k)
+        if st == "new":
+            r = alert_reasons(x, True)
+            if r: alerts.append((x["c"], alert_text(x, "new", r)))
+        elif st == "mod" and x["c"] < oldp[k]:
+            r = alert_reasons(x, False)
+            if r: alerts.append((x["c"], alert_text(x, "mod", r, oldp[k])))
+    alerts.sort(key=lambda a: a[0])
+    res = {"avvisi": "nessun avviso"}
+    if alerts:
+        res["avvisi"] = send_blocks(os.environ.get("DISCORD_WEBHOOK", ""),
+                                    "**Steam Market — Origins TCG · avvisi**",
+                                    [a[1] for a in alerts], codeblock=False)
+
+    # ---- recap
+    rome = datetime.timezone(datetime.timedelta(hours=1))
+    now_local = datetime.datetime.now(rome).strftime("%d/%m %H:%M")
+    top = [x for x in cur.values() if in_top(x)]
+    low = [x for x in cur.values() if in_low(x)]
+    res["recap_top"] = recap(os.environ.get("DISCORD_WEBHOOK_TOP", ""), "Recap Grade 10 Enhanced + Grade 1",
+                             top, status, oldp, [x for x in gone if in_top(x)], baseline, now_local)
+    res["recap_low"] = recap(os.environ.get("DISCORD_WEBHOOK_LOW", ""), "Recap Grade 1.5 – 2.5",
+                             low, status, oldp, [x for x in gone if in_low(x)], baseline, now_local)
+
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
-    json.dump({"updated": now, "tracked": tracked, "listing_count": len(current)},
-              open(STATE, "w"), indent=1)
-    print(json.dumps({"time": now, "baseline": prev is None, "card_types": len(types),
-                      "listings_seen": len(current), "tracked_now": list(tracked.values()),
-                      "events": events, "discord": discord_status, "errors": errors, "warnings": warnings},
-                     indent=1, ensure_ascii=False))
+    if not DRY:
+        with open(STATE, "w") as f:
+            f.write('{"updated": "%s", "listings": {\n' % now)
+            f.write(",\n".join(json.dumps(k) + ": " + json.dumps(v, ensure_ascii=False, sort_keys=True)
+                               for k, v in sorted(cur.items())))
+            f.write("\n}}\n")
+    print(json.dumps({"time": now, "baseline": baseline, "card_types": len(types), "listings": len(cur),
+                      "alerts": len(alerts), "top": len(top), "low": len(low),
+                      "new": sum(1 for s in status.values() if s == "new"),
+                      "mod": sum(1 for s in status.values() if s == "mod"), "gone": len(gone),
+                      "discord": res, "errors": errors}, indent=1, ensure_ascii=False))
 
 if __name__ == "__main__":
     main()
