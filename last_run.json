@@ -1,18 +1,38 @@
 {
- "time": "2026-12-13T13:30:39+00:00",
+ "time": "2026-12-13T14:18:34+00:00",
  "baseline": false,
  "card_types": 48,
- "listings": 1599,
- "alerts": 4,
+ "listings": 1607,
+ "alerts": 1,
  "top": 66,
  "low": 32,
- "new": 116,
- "mod": 48,
- "gone": 22,
+ "new": 28,
+ "mod": 7,
+ "gone": 20,
  "discord": {
   "avvisi": "ok",
-  "recap_top": "ok",
+  "recap_top": "nessun cambiamento",
   "recap_low": "ok"
  },
- "errors": []
+ "errors": [
+  "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique: nessun dato a start=20",
+  "Dracula | Myths & Legends | #209 | Prestige IV_unique: nessun dato a start=0",
+  "Merlin | Myths & Legends | #205 | Prestige II_unique: nessun dato a start=20",
+  "Galahad | Myths & Legends | #094 | Prestige I_unique: nessun dato a start=0",
+  "Scarecrow | Myths & Legends | #052 | Prestige I_unique: nessun dato a start=20",
+  "Little John | Myths & Legends | #032 | Prestige I_unique: nessun dato a start=40",
+  "Dark Omen | Myths & Legends | #017 | Prestige II_unique: nessun dato a start=0",
+  "Bigfoot | Myths & Legends | #077 | Prestige I_unique: nessun dato a start=20",
+  "Van Helsing | Myths & Legends | #213 | Prestige III_unique: nessun dato a start=0",
+  "Mulan | Myths & Legends | #207 | Prestige III_unique: nessun dato a start=20",
+  "Dorothy | Myths & Legends | #203 | Prestige III_unique: nessun dato a start=20",
+  "Golden Egg | Myths & Legends | #022 | Prestige I_unique: saltata per limite di tempo",
+  "Baby Bear | Myths & Legends | #172 | Prestige I_unique: saltata per limite di tempo",
+  "Beauty | Myths & Legends | #178 | Prestige II_unique: saltata per limite di tempo",
+  "Sandman | Myths & Legends | #083 | Prestige I_unique: saltata per limite di tempo",
+  "Aladdin | Myths & Legends | #028 | Prestige I_unique: saltata per limite di tempo",
+  "Banshee | Myths & Legends | #097 | Prestige I_unique: saltata per limite di tempo",
+  "Huntsman | Myths & Legends | #012 | Prestige I_unique: saltata per limite di tempo",
+  "En Passant | Myths & Legends | #109 | Prestige II_unique: saltata per limite di tempo"
+ ]
 }
