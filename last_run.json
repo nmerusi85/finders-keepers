@@ -1,117 +1,89 @@
 {
- "time": "2026-12-13T00:58:33+00:00",
+ "time": "2026-12-13T02:58:41+00:00",
  "baseline": false,
  "card_types": 57,
- "listings_seen": 561,
+ "listings_seen": 1341,
  "tracked_now": [
   {
-   "listingid": "8371716989758587733",
-   "card_id": "517513886487855903",
+   "listingid": "4885498054361644184",
+   "card_id": "502877187694941238",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Beauty | Myths & Legends | #178 | Prestige II",
-   "hash": "Beauty | Myths & Legends | #178 | Prestige II_unique",
-   "price_cents": 12961,
-   "price": "$129.61",
+   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
+   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
+   "price_cents": 6275,
+   "price": "$62.75",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Beauty%20%7C%20Myths%20%26%20Legends%20%7C%20%23178%20%7C%20Prestige%20II_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "2991990844471579921",
-   "card_id": "515262086667526417",
+   "listingid": "7434658826791157136",
+   "card_id": "492744088529903248",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Roo | Myths & Legends | #037 | Prestige I",
-   "hash": "Roo | Myths & Legends | #037 | Prestige I_unique",
-   "price_cents": 5399,
-   "price": "$53.99",
+   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
+   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
+   "price_cents": 23761,
+   "price": "$237.61",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Roo%20%7C%20Myths%20%26%20Legends%20%7C%20%23037%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "694250249917159287",
-   "card_id": "506254887410690906",
+   "listingid": "1005455215958617900",
+   "card_id": "504003087599535492",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Roo | Myths & Legends | #037 | Prestige I",
-   "hash": "Roo | Myths & Legends | #037 | Prestige I_unique",
-   "price_cents": 5823,
-   "price": "$58.23",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Roo%20%7C%20Myths%20%26%20Legends%20%7C%20%23037%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "4485419781748375999",
-   "card_id": "517514154292010037",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
-   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
-   "price_cents": 7732,
-   "price": "$77.32",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "764319375207426612",
-   "card_id": "508506687222039494",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
-   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
-   "price_cents": 7764,
-   "price": "$77.64",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "1876454215455513977",
-   "card_id": "513010554552657523",
-   "grade": "Grade 1",
-   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
-   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
-   "price_cents": 45359,
-   "price": "$453.59",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
-  {
-   "listingid": "5388510544363360244",
-   "card_id": "507380787331470606",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Merlin | Myths & Legends | #205 | Prestige II",
-   "hash": "Merlin | Myths & Legends | #205 | Prestige II_unique",
+   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
+   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
    "price_cents": 24840,
    "price": "$248.40",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Merlin%20%7C%20Myths%20%26%20Legends%20%7C%20%23205%20%7C%20Prestige%20II_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "2584344904302746991",
-   "card_id": "505129255229951610",
+   "listingid": "5912623296154338733",
+   "card_id": "509632587137011805",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Scarecrow | Myths & Legends | #052 | Prestige I",
-   "hash": "Scarecrow | Myths & Legends | #052 | Prestige I_unique",
-   "price_cents": 15000,
-   "price": "$150.00",
+   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
+   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
+   "price_cents": 9116,
+   "price": "$91.16",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Scarecrow%20%7C%20Myths%20%26%20Legends%20%7C%20%23052%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "2050098086395754214",
+   "card_id": "519765686308903748",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
+   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
+   "price_cents": 9899,
+   "price": "$98.99",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "9096607710383194424",
+   "card_id": "507380787332196138",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
+   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
+   "price_cents": 16200,
+   "price": "$162.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
@@ -131,169 +103,15 @@
    ]
   },
   {
-   "listingid": "891055065392769640",
-   "card_id": "491618456326929780",
-   "grade": "Grade 1",
-   "name": "Unique Shield Maiden | Myths & Legends | #013 | Prestige I",
-   "hash": "Shield Maiden | Myths & Legends | #013 | Prestige I_unique",
-   "price_cents": 6700,
-   "price": "$67.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Shield%20Maiden%20%7C%20Myths%20%26%20Legends%20%7C%20%23013%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
-  {
-   "listingid": "3616571118618278264",
-   "card_id": "502877187692131183",
-   "grade": "Grade 1",
-   "name": "Unique Aladdin | Myths & Legends | #028 | Prestige I",
-   "hash": "Aladdin | Myths & Legends | #028 | Prestige I_unique",
-   "price_cents": 16231,
-   "price": "$162.31",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Aladdin%20%7C%20Myths%20%26%20Legends%20%7C%20%23028%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
-  {
-   "listingid": "7496545975403376936",
-   "card_id": "508506687233274765",
+   "listingid": "8371716989758587733",
+   "card_id": "517513886487855903",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Banshee | Myths & Legends | #097 | Prestige I",
-   "hash": "Banshee | Myths & Legends | #097 | Prestige I_unique",
-   "price_cents": 7764,
-   "price": "$77.64",
+   "name": "Unique Beauty | Myths & Legends | #178 | Prestige II",
+   "hash": "Beauty | Myths & Legends | #178 | Prestige II_unique",
+   "price_cents": 12961,
+   "price": "$129.61",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Banshee%20%7C%20Myths%20%26%20Legends%20%7C%20%23097%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "4120721147034772983",
-   "card_id": "510758487046368337",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Banshee | Myths & Legends | #097 | Prestige I",
-   "hash": "Banshee | Myths & Legends | #097 | Prestige I_unique",
-   "price_cents": 14881,
-   "price": "$148.81",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Banshee%20%7C%20Myths%20%26%20Legends%20%7C%20%23097%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "659282857208128441",
-   "card_id": "515262086680003665",
-   "grade": "Grade 1",
-   "name": "Unique Banshee | Myths & Legends | #097 | Prestige I",
-   "hash": "Banshee | Myths & Legends | #097 | Prestige I_unique",
-   "price_cents": 32400,
-   "price": "$324.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Banshee%20%7C%20Myths%20%26%20Legends%20%7C%20%23097%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
-  {
-   "listingid": "8653513445174021823",
-   "card_id": "506254887409782765",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Mothman | Myths & Legends | #079 | Prestige I",
-   "hash": "Mothman | Myths & Legends | #079 | Prestige I_unique",
-   "price_cents": 5823,
-   "price": "$58.23",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Mothman%20%7C%20Myths%20%26%20Legends%20%7C%20%23079%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "6522238202599785244",
-   "card_id": "491618188632269361",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
-   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
-   "price_cents": 8457,
-   "price": "$84.57",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "4408356301512019197",
-   "card_id": "519765686292926486",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
-   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
-   "price_cents": 11249,
-   "price": "$112.49",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "3486975091681502331",
-   "card_id": "510758487046377106",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
-   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
-   "price_cents": 13228,
-   "price": "$132.28",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "8062151153016662680",
-   "card_id": "491618188632290867",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Sandman | Myths & Legends | #083 | Prestige I",
-   "hash": "Sandman | Myths & Legends | #083 | Prestige I_unique",
-   "price_cents": 13289,
-   "price": "$132.89",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Sandman%20%7C%20Myths%20%26%20Legends%20%7C%20%23083%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "502197926853374346",
-   "card_id": "505128987505381578",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Sandman | Myths & Legends | #083 | Prestige I",
-   "hash": "Sandman | Myths & Legends | #083 | Prestige I_unique",
-   "price_cents": 24998,
-   "price": "$249.98",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Sandman%20%7C%20Myths%20%26%20Legends%20%7C%20%23083%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "7298047969029462146",
-   "card_id": "490492288716397107",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Golden Egg | Myths & Legends | #022 | Prestige I",
-   "hash": "Golden Egg | Myths & Legends | #022 | Prestige I_unique",
-   "price_cents": 6481,
-   "price": "$64.81",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Golden%20Egg%20%7C%20Myths%20%26%20Legends%20%7C%20%23022%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Beauty%20%7C%20Myths%20%26%20Legends%20%7C%20%23178%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
@@ -411,6 +229,398 @@
    ]
   },
   {
+   "listingid": "2584344904302746991",
+   "card_id": "505129255229951610",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Scarecrow | Myths & Legends | #052 | Prestige I",
+   "hash": "Scarecrow | Myths & Legends | #052 | Prestige I_unique",
+   "price_cents": 15000,
+   "price": "$150.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Scarecrow%20%7C%20Myths%20%26%20Legends%20%7C%20%23052%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "1018946039210458040",
+   "card_id": "514136186769098166",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Big Bad Wolf | Myths & Legends | #014 | Prestige I",
+   "hash": "Big Bad Wolf | Myths & Legends | #014 | Prestige I_unique",
+   "price_cents": 5940,
+   "price": "$59.40",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Big%20Bad%20Wolf%20%7C%20Myths%20%26%20Legends%20%7C%20%23014%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "7050839230854458166",
+   "card_id": "492744356275065434",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Big Bad Wolf | Myths & Legends | #014 | Prestige I",
+   "hash": "Big Bad Wolf | Myths & Legends | #014 | Prestige I_unique",
+   "price_cents": 20000,
+   "price": "$200.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Big%20Bad%20Wolf%20%7C%20Myths%20%26%20Legends%20%7C%20%23014%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "8653513445174021823",
+   "card_id": "506254887409782765",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Mothman | Myths & Legends | #079 | Prestige I",
+   "hash": "Mothman | Myths & Legends | #079 | Prestige I_unique",
+   "price_cents": 5823,
+   "price": "$58.23",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Mothman%20%7C%20Myths%20%26%20Legends%20%7C%20%23079%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "1040865881017818405",
+   "card_id": "505129255230013019",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Marian | Myths & Legends | #030 | Prestige I",
+   "hash": "Marian | Myths & Legends | #030 | Prestige I_unique",
+   "price_cents": 4225,
+   "price": "$42.25",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Marian%20%7C%20Myths%20%26%20Legends%20%7C%20%23030%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "5791405866472368206",
+   "card_id": "513010554552640524",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Humpty | Myths & Legends | #034 | Prestige I",
+   "hash": "Humpty | Myths & Legends | #034 | Prestige I_unique",
+   "price_cents": 4320,
+   "price": "$43.20",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Humpty%20%7C%20Myths%20%26%20Legends%20%7C%20%23034%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "978186601417313587",
+   "card_id": "491618188636991835",
+   "grade": "Grade 1",
+   "name": "Unique Humpty | Myths & Legends | #034 | Prestige I",
+   "hash": "Humpty | Myths & Legends | #034 | Prestige I_unique",
+   "price_cents": 16200,
+   "price": "$162.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Humpty%20%7C%20Myths%20%26%20Legends%20%7C%20%23034%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "listingid": "8676398429784743293",
+   "card_id": "515262086667521663",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Bullseye | Myths & Legends | #008 | Prestige I",
+   "hash": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
+   "price_cents": 4320,
+   "price": "$43.20",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Bullseye%20%7C%20Myths%20%26%20Legends%20%7C%20%23008%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "2120847409681083490",
+   "card_id": "491618188626420676",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Bullseye | Myths & Legends | #008 | Prestige I",
+   "hash": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
+   "price_cents": 4600,
+   "price": "$46.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Bullseye%20%7C%20Myths%20%26%20Legends%20%7C%20%23008%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "8229154048876366222",
+   "card_id": "517514154292054214",
+   "grade": "Grade 1",
+   "name": "Unique Bullseye | Myths & Legends | #008 | Prestige I",
+   "hash": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
+   "price_cents": 10649,
+   "price": "$106.49",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Bullseye%20%7C%20Myths%20%26%20Legends%20%7C%20%23008%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "listingid": "3519634278185198920",
+   "card_id": "515262354457443338",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Huntsman | Myths & Legends | #012 | Prestige I",
+   "hash": "Huntsman | Myths & Legends | #012 | Prestige I_unique",
+   "price_cents": 10801,
+   "price": "$108.01",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Huntsman%20%7C%20Myths%20%26%20Legends%20%7C%20%23012%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "3411141441784762574",
+   "card_id": "514136186758107818",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Huntsman | Myths & Legends | #012 | Prestige I",
+   "hash": "Huntsman | Myths & Legends | #012 | Prestige I_unique",
+   "price_cents": 13027,
+   "price": "$130.27",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Huntsman%20%7C%20Myths%20%26%20Legends%20%7C%20%23012%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "2991990844471579921",
+   "card_id": "515262086667526417",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Roo | Myths & Legends | #037 | Prestige I",
+   "hash": "Roo | Myths & Legends | #037 | Prestige I_unique",
+   "price_cents": 5399,
+   "price": "$53.99",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Roo%20%7C%20Myths%20%26%20Legends%20%7C%20%23037%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "694250249917159287",
+   "card_id": "506254887410690906",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Roo | Myths & Legends | #037 | Prestige I",
+   "hash": "Roo | Myths & Legends | #037 | Prestige I_unique",
+   "price_cents": 5823,
+   "price": "$58.23",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Roo%20%7C%20Myths%20%26%20Legends%20%7C%20%23037%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "6743511895339143272",
+   "card_id": "502877187703658561",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Bigfoot | Myths & Legends | #077 | Prestige I",
+   "hash": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
+   "price_cents": 11881,
+   "price": "$118.81",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Bigfoot%20%7C%20Myths%20%26%20Legends%20%7C%20%23077%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "5886080566140719913",
+   "card_id": "518639786386266784",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Bigfoot | Myths & Legends | #077 | Prestige I",
+   "hash": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
+   "price_cents": 12420,
+   "price": "$124.20",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Bigfoot%20%7C%20Myths%20%26%20Legends%20%7C%20%23077%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "6522238202599785244",
+   "card_id": "491618188632269361",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
+   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
+   "price_cents": 8457,
+   "price": "$84.57",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "4408356301512019197",
+   "card_id": "519765686292926486",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
+   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
+   "price_cents": 11249,
+   "price": "$112.49",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "3486975091681502331",
+   "card_id": "510758487046377106",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
+   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
+   "price_cents": 13228,
+   "price": "$132.28",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "4485419781748375999",
+   "card_id": "517514154292010037",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
+   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
+   "price_cents": 7732,
+   "price": "$77.32",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "764319375207426612",
+   "card_id": "508506687222039494",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
+   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
+   "price_cents": 7764,
+   "price": "$77.64",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "1876454215455513977",
+   "card_id": "513010554552657523",
+   "grade": "Grade 1",
+   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
+   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
+   "price_cents": 37801,
+   "price": "$378.01",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "listingid": "7496545975403376936",
+   "card_id": "508506687233274765",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Banshee | Myths & Legends | #097 | Prestige I",
+   "hash": "Banshee | Myths & Legends | #097 | Prestige I_unique",
+   "price_cents": 7764,
+   "price": "$77.64",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Banshee%20%7C%20Myths%20%26%20Legends%20%7C%20%23097%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "4120721147034772983",
+   "card_id": "510758487046368337",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Banshee | Myths & Legends | #097 | Prestige I",
+   "hash": "Banshee | Myths & Legends | #097 | Prestige I_unique",
+   "price_cents": 14881,
+   "price": "$148.81",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Banshee%20%7C%20Myths%20%26%20Legends%20%7C%20%23097%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "659282857208128441",
+   "card_id": "515262086680003665",
+   "grade": "Grade 1",
+   "name": "Unique Banshee | Myths & Legends | #097 | Prestige I",
+   "hash": "Banshee | Myths & Legends | #097 | Prestige I_unique",
+   "price_cents": 32400,
+   "price": "$324.00",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Banshee%20%7C%20Myths%20%26%20Legends%20%7C%20%23097%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "listingid": "7996035057842834525",
+   "card_id": "507380787332189201",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Little John | Myths & Legends | #032 | Prestige I",
+   "hash": "Little John | Myths & Legends | #032 | Prestige I_unique",
+   "price_cents": 3239,
+   "price": "$32.39",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Little%20John%20%7C%20Myths%20%26%20Legends%20%7C%20%23032%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "2417683020266768253",
+   "card_id": "500625655580504864",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Black Knight | Myths & Legends | #005 | Prestige I",
+   "hash": "Black Knight | Myths & Legends | #005 | Prestige I_unique",
+   "price_cents": 10801,
+   "price": "$108.01",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Black%20Knight%20%7C%20Myths%20%26%20Legends%20%7C%20%23005%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "listingid": "5388510544363360244",
+   "card_id": "507380787331470606",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Merlin | Myths & Legends | #205 | Prestige II",
+   "hash": "Merlin | Myths & Legends | #205 | Prestige II_unique",
+   "price_cents": 24840,
+   "price": "$248.40",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Merlin%20%7C%20Myths%20%26%20Legends%20%7C%20%23205%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
    "listingid": "6625695883965356998",
    "card_id": "515262086660187312",
    "grade": "Grade 10 Enhanced",
@@ -439,57 +649,57 @@
    ]
   },
   {
-   "listingid": "7996035057842834525",
-   "card_id": "507380787332189201",
+   "listingid": "5961026379658832796",
+   "card_id": "505129255229751561",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Little John | Myths & Legends | #032 | Prestige I",
-   "hash": "Little John | Myths & Legends | #032 | Prestige I_unique",
-   "price_cents": 3780,
-   "price": "$37.80",
+   "name": "Unique Boitata | Myths & Legends | #120 | Prestige II",
+   "hash": "Boitata | Myths & Legends | #120 | Prestige II_unique",
+   "price_cents": 14895,
+   "price": "$148.95",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Little%20John%20%7C%20Myths%20%26%20Legends%20%7C%20%23032%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Boitata%20%7C%20Myths%20%26%20Legends%20%7C%20%23120%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "4885498054361644184",
-   "card_id": "502877187694941238",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
-   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
-   "price_cents": 6275,
-   "price": "$62.75",
+   "listingid": "6552927769459363186",
+   "card_id": "517514154292125509",
+   "grade": "Grade 1",
+   "name": "Unique Boitata | Myths & Legends | #120 | Prestige II",
+   "hash": "Boitata | Myths & Legends | #120 | Prestige II_unique",
+   "price_cents": 34776,
+   "price": "$347.76",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Boitata%20%7C%20Myths%20%26%20Legends%20%7C%20%23120%20%7C%20Prestige%20II_unique",
    "reasons": [
-    "Grade 10 Enhanced"
+    "Grade 1"
    ]
   },
   {
-   "listingid": "7434658826791157136",
-   "card_id": "492744088529903248",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
-   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
-   "price_cents": 23761,
-   "price": "$237.61",
+   "listingid": "3616571118618278264",
+   "card_id": "502877187692131183",
+   "grade": "Grade 1",
+   "name": "Unique Aladdin | Myths & Legends | #028 | Prestige I",
+   "hash": "Aladdin | Myths & Legends | #028 | Prestige I_unique",
+   "price_cents": 16231,
+   "price": "$162.31",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Aladdin%20%7C%20Myths%20%26%20Legends%20%7C%20%23028%20%7C%20Prestige%20I_unique",
    "reasons": [
-    "Grade 10 Enhanced"
+    "Grade 1"
    ]
   },
   {
-   "listingid": "1005455215958617900",
-   "card_id": "504003087599535492",
+   "listingid": "7298047969029462146",
+   "card_id": "490492288716397107",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Rain of Arrows | Myths & Legends | #107 | Prestige I",
-   "hash": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique",
-   "price_cents": 24840,
-   "price": "$248.40",
+   "name": "Unique Golden Egg | Myths & Legends | #022 | Prestige I",
+   "hash": "Golden Egg | Myths & Legends | #022 | Prestige I_unique",
+   "price_cents": 6481,
+   "price": "$64.81",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Rain%20of%20Arrows%20%7C%20Myths%20%26%20Legends%20%7C%20%23107%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Golden%20Egg%20%7C%20Myths%20%26%20Legends%20%7C%20%23022%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
@@ -537,160 +747,6 @@
    ]
   },
   {
-   "listingid": "5912623296154338733",
-   "card_id": "509632587137011805",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
-   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
-   "price_cents": 9116,
-   "price": "$91.16",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "2050098086395754214",
-   "card_id": "519765686308903748",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
-   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
-   "price_cents": 9899,
-   "price": "$98.99",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "9096607710383194424",
-   "card_id": "507380787332196138",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Stroke of Midnight | Myths & Legends | #069 | Prestige II",
-   "hash": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique",
-   "price_cents": 16200,
-   "price": "$162.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Stroke%20of%20Midnight%20%7C%20Myths%20%26%20Legends%20%7C%20%23069%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "8676398429784743293",
-   "card_id": "515262086667521663",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Bullseye | Myths & Legends | #008 | Prestige I",
-   "hash": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
-   "price_cents": 4320,
-   "price": "$43.20",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Bullseye%20%7C%20Myths%20%26%20Legends%20%7C%20%23008%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "2120847409681083490",
-   "card_id": "491618188626420676",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Bullseye | Myths & Legends | #008 | Prestige I",
-   "hash": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
-   "price_cents": 4600,
-   "price": "$46.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Bullseye%20%7C%20Myths%20%26%20Legends%20%7C%20%23008%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "5791405866472368206",
-   "card_id": "513010554552640524",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Humpty | Myths & Legends | #034 | Prestige I",
-   "hash": "Humpty | Myths & Legends | #034 | Prestige I_unique",
-   "price_cents": 4320,
-   "price": "$43.20",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Humpty%20%7C%20Myths%20%26%20Legends%20%7C%20%23034%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "978186601417313587",
-   "card_id": "491618188636991835",
-   "grade": "Grade 1",
-   "name": "Unique Humpty | Myths & Legends | #034 | Prestige I",
-   "hash": "Humpty | Myths & Legends | #034 | Prestige I_unique",
-   "price_cents": 16200,
-   "price": "$162.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Humpty%20%7C%20Myths%20%26%20Legends%20%7C%20%23034%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
-  {
-   "listingid": "5778175287015040478",
-   "card_id": "490492288712959137",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Boogeyman | Myths & Legends | #081 | Prestige II",
-   "hash": "Boogeyman | Myths & Legends | #081 | Prestige II_unique",
-   "price_cents": 21599,
-   "price": "$215.99",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Boogeyman%20%7C%20Myths%20%26%20Legends%20%7C%20%23081%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "5229369708537848320",
-   "card_id": "504003087599541006",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Boogeyman | Myths & Legends | #081 | Prestige II",
-   "hash": "Boogeyman | Myths & Legends | #081 | Prestige II_unique",
-   "price_cents": 64798,
-   "price": "$647.98",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Boogeyman%20%7C%20Myths%20%26%20Legends%20%7C%20%23081%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "6743511895339143272",
-   "card_id": "502877187703658561",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Bigfoot | Myths & Legends | #077 | Prestige I",
-   "hash": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
-   "price_cents": 11881,
-   "price": "$118.81",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Bigfoot%20%7C%20Myths%20%26%20Legends%20%7C%20%23077%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "5886080566140719913",
-   "card_id": "518639786386266784",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Bigfoot | Myths & Legends | #077 | Prestige I",
-   "hash": "Bigfoot | Myths & Legends | #077 | Prestige I_unique",
-   "price_cents": 12420,
-   "price": "$124.20",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Bigfoot%20%7C%20Myths%20%26%20Legends%20%7C%20%23077%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
    "listingid": "6734367568904395380",
    "card_id": "519765954064914616",
    "grade": "Grade 10 Enhanced",
@@ -733,99 +789,57 @@
    ]
   },
   {
-   "listingid": "5961026379658832796",
-   "card_id": "505129255229751561",
+   "listingid": "5778175287015040478",
+   "card_id": "490492288712959137",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Boitata | Myths & Legends | #120 | Prestige II",
-   "hash": "Boitata | Myths & Legends | #120 | Prestige II_unique",
-   "price_cents": 14895,
-   "price": "$148.95",
+   "name": "Unique Boogeyman | Myths & Legends | #081 | Prestige II",
+   "hash": "Boogeyman | Myths & Legends | #081 | Prestige II_unique",
+   "price_cents": 19439,
+   "price": "$194.39",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Boitata%20%7C%20Myths%20%26%20Legends%20%7C%20%23120%20%7C%20Prestige%20II_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Boogeyman%20%7C%20Myths%20%26%20Legends%20%7C%20%23081%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "7817198975115388402",
-   "card_id": "517514154292125509",
-   "grade": "Grade 1",
-   "name": "Unique Boitata | Myths & Legends | #120 | Prestige II",
-   "hash": "Boitata | Myths & Legends | #120 | Prestige II_unique",
-   "price_cents": 49680,
-   "price": "$496.80",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Boitata%20%7C%20Myths%20%26%20Legends%20%7C%20%23120%20%7C%20Prestige%20II_unique",
-   "reasons": [
-    "Grade 1"
-   ]
-  },
-  {
-   "listingid": "1018946039210458040",
-   "card_id": "514136186769098166",
+   "listingid": "5229369708537848320",
+   "card_id": "504003087599541006",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Big Bad Wolf | Myths & Legends | #014 | Prestige I",
-   "hash": "Big Bad Wolf | Myths & Legends | #014 | Prestige I_unique",
-   "price_cents": 5940,
-   "price": "$59.40",
+   "name": "Unique Boogeyman | Myths & Legends | #081 | Prestige II",
+   "hash": "Boogeyman | Myths & Legends | #081 | Prestige II_unique",
+   "price_cents": 64798,
+   "price": "$647.98",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Big%20Bad%20Wolf%20%7C%20Myths%20%26%20Legends%20%7C%20%23014%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Boogeyman%20%7C%20Myths%20%26%20Legends%20%7C%20%23081%20%7C%20Prestige%20II_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "7050839230854458166",
-   "card_id": "492744356275065434",
+   "listingid": "8062151153016662680",
+   "card_id": "491618188632290867",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Big Bad Wolf | Myths & Legends | #014 | Prestige I",
-   "hash": "Big Bad Wolf | Myths & Legends | #014 | Prestige I_unique",
-   "price_cents": 20000,
-   "price": "$200.00",
+   "name": "Unique Sandman | Myths & Legends | #083 | Prestige I",
+   "hash": "Sandman | Myths & Legends | #083 | Prestige I_unique",
+   "price_cents": 13289,
+   "price": "$132.89",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Big%20Bad%20Wolf%20%7C%20Myths%20%26%20Legends%20%7C%20%23014%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Sandman%20%7C%20Myths%20%26%20Legends%20%7C%20%23083%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
-   "listingid": "3645355440635743451",
-   "card_id": "490492556506842947",
+   "listingid": "502197926853374346",
+   "card_id": "505128987505381578",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Huntsman | Myths & Legends | #012 | Prestige I",
-   "hash": "Huntsman | Myths & Legends | #012 | Prestige I_unique",
-   "price_cents": 3117,
-   "price": "$31.17",
+   "name": "Unique Sandman | Myths & Legends | #083 | Prestige I",
+   "hash": "Sandman | Myths & Legends | #083 | Prestige I_unique",
+   "price_cents": 24998,
+   "price": "$249.98",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Huntsman%20%7C%20Myths%20%26%20Legends%20%7C%20%23012%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "3519634278185198920",
-   "card_id": "515262354457443338",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Huntsman | Myths & Legends | #012 | Prestige I",
-   "hash": "Huntsman | Myths & Legends | #012 | Prestige I_unique",
-   "price_cents": 10801,
-   "price": "$108.01",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Huntsman%20%7C%20Myths%20%26%20Legends%20%7C%20%23012%20%7C%20Prestige%20I_unique",
-   "reasons": [
-    "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "listingid": "3411141441784762574",
-   "card_id": "514136186758107818",
-   "grade": "Grade 10 Enhanced",
-   "name": "Unique Huntsman | Myths & Legends | #012 | Prestige I",
-   "hash": "Huntsman | Myths & Legends | #012 | Prestige I_unique",
-   "price_cents": 13027,
-   "price": "$130.27",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Huntsman%20%7C%20Myths%20%26%20Legends%20%7C%20%23012%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Sandman%20%7C%20Myths%20%26%20Legends%20%7C%20%23083%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
@@ -833,23 +847,116 @@
  ],
  "events": [
   {
-   "type": "price_change",
-   "old_price": "$75.59",
-   "listingid": "2991990844471579921",
-   "card_id": "515262086667526417",
+   "type": "new",
+   "listingid": "1040865881017818405",
+   "card_id": "505129255230013019",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Roo | Myths & Legends | #037 | Prestige I",
-   "hash": "Roo | Myths & Legends | #037 | Prestige I_unique",
-   "price_cents": 5399,
-   "price": "$53.99",
+   "name": "Unique Marian | Myths & Legends | #030 | Prestige I",
+   "hash": "Marian | Myths & Legends | #030 | Prestige I_unique",
+   "price_cents": 4225,
+   "price": "$42.25",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Roo%20%7C%20Myths%20%26%20Legends%20%7C%20%23037%20%7C%20Prestige%20I_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Marian%20%7C%20Myths%20%26%20Legends%20%7C%20%23030%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
    ]
   },
   {
    "type": "new",
+   "listingid": "8229154048876366222",
+   "card_id": "517514154292054214",
+   "grade": "Grade 1",
+   "name": "Unique Bullseye | Myths & Legends | #008 | Prestige I",
+   "hash": "Bullseye | Myths & Legends | #008 | Prestige I_unique",
+   "price_cents": 10649,
+   "price": "$106.49",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Bullseye%20%7C%20Myths%20%26%20Legends%20%7C%20%23008%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "type": "price_change",
+   "old_price": "$453.59",
+   "listingid": "1876454215455513977",
+   "card_id": "513010554552657523",
+   "grade": "Grade 1",
+   "name": "Unique Three Not So Little Pigs | Myths & Legends | #201 | Prestige I",
+   "hash": "Three Not So Little Pigs | Myths & Legends | #201 | Prestige I_unique",
+   "price_cents": 37801,
+   "price": "$378.01",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Three%20Not%20So%20Little%20Pigs%20%7C%20Myths%20%26%20Legends%20%7C%20%23201%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "type": "price_change",
+   "old_price": "$37.80",
+   "listingid": "7996035057842834525",
+   "card_id": "507380787332189201",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Little John | Myths & Legends | #032 | Prestige I",
+   "hash": "Little John | Myths & Legends | #032 | Prestige I_unique",
+   "price_cents": 3239,
+   "price": "$32.39",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Little%20John%20%7C%20Myths%20%26%20Legends%20%7C%20%23032%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "type": "new",
+   "listingid": "2417683020266768253",
+   "card_id": "500625655580504864",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Black Knight | Myths & Legends | #005 | Prestige I",
+   "hash": "Black Knight | Myths & Legends | #005 | Prestige I_unique",
+   "price_cents": 10801,
+   "price": "$108.01",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Black%20Knight%20%7C%20Myths%20%26%20Legends%20%7C%20%23005%20%7C%20Prestige%20I_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "type": "price_change",
+   "old_price": "$496.80",
+   "listingid": "6552927769459363186",
+   "card_id": "517514154292125509",
+   "grade": "Grade 1",
+   "name": "Unique Boitata | Myths & Legends | #120 | Prestige II",
+   "hash": "Boitata | Myths & Legends | #120 | Prestige II_unique",
+   "price_cents": 34776,
+   "price": "$347.76",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Boitata%20%7C%20Myths%20%26%20Legends%20%7C%20%23120%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 1"
+   ]
+  },
+  {
+   "type": "price_change",
+   "old_price": "$215.99",
+   "listingid": "5778175287015040478",
+   "card_id": "490492288712959137",
+   "grade": "Grade 10 Enhanced",
+   "name": "Unique Boogeyman | Myths & Legends | #081 | Prestige II",
+   "hash": "Boogeyman | Myths & Legends | #081 | Prestige II_unique",
+   "price_cents": 19439,
+   "price": "$194.39",
+   "currency": 1,
+   "url": "https://steamcommunity.com/market/listings/4429430/Boogeyman%20%7C%20Myths%20%26%20Legends%20%7C%20%23081%20%7C%20Prestige%20II_unique",
+   "reasons": [
+    "Grade 10 Enhanced"
+   ]
+  },
+  {
+   "type": "gone",
    "listingid": "891055065392769640",
    "card_id": "491618456326929780",
    "grade": "Grade 1",
@@ -864,69 +971,24 @@
    ]
   },
   {
-   "type": "price_change",
-   "old_price": "$120.81",
-   "listingid": "6522238202599785244",
-   "card_id": "491618188632269361",
+   "type": "gone",
+   "listingid": "3645355440635743451",
+   "card_id": "490492556506842947",
    "grade": "Grade 10 Enhanced",
-   "name": "Unique Trash for Treasure | Myths & Legends | #060 | Prestige II",
-   "hash": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique",
-   "price_cents": 8457,
-   "price": "$84.57",
+   "name": "Unique Huntsman | Myths & Legends | #012 | Prestige I",
+   "hash": "Huntsman | Myths & Legends | #012 | Prestige I_unique",
+   "price_cents": 3117,
+   "price": "$31.17",
    "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Trash%20for%20Treasure%20%7C%20Myths%20%26%20Legends%20%7C%20%23060%20%7C%20Prestige%20II_unique",
+   "url": "https://steamcommunity.com/market/listings/4429430/Huntsman%20%7C%20Myths%20%26%20Legends%20%7C%20%23012%20%7C%20Prestige%20I_unique",
    "reasons": [
     "Grade 10 Enhanced"
-   ]
-  },
-  {
-   "type": "new",
-   "listingid": "6392124581650516460",
-   "card_id": "507381055088876043",
-   "grade": "Grade 10",
-   "name": "Unique Obliterate | Myths & Legends | #180 | Prestige IV",
-   "hash": "Obliterate | Myths & Legends | #180 | Prestige IV_unique",
-   "price_cents": 100000,
-   "price": "$1,000.00",
-   "currency": 1,
-   "url": "https://steamcommunity.com/market/listings/4429430/Obliterate%20%7C%20Myths%20%26%20Legends%20%7C%20%23180%20%7C%20Prestige%20IV_unique",
-   "reasons": [
-    "Obliterate"
    ]
   }
  ],
  "discord": "ok",
  "errors": [
-  "Mulan | Myths & Legends | #207 | Prestige III_unique: nessun dato a start=20 (Steam non ha restituito le inserzioni)",
-  "Lightning Strike GDC 2026 Tournament Card | Top 8_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "En Passant | Myths & Legends | #109 | Prestige II_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Little John | Myths & Legends | #032 | Prestige I_unique: nessun dato a start=20 (Steam non ha restituito le inserzioni)",
-  "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Boitata | Myths & Legends | #120 | Prestige II_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Glinda | Myths & Legends | #095 | Prestige I_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Scarecrow | Myths & Legends | #052 | Harvest Bowl-Top 16_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Fairy Godmother | Myths & Legends | #015 | Prestige I_unique: nessun dato a start=20 (Steam non ha restituito le inserzioni)",
-  "Humpty | Myths & Legends | #034 | Prestige I_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Bandersnatch | Myths & Legends | #159 | Prestige I_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Boogeyman | Myths & Legends | #081 | Prestige II_unique: nessun dato a start=20 (Steam non ha restituito le inserzioni)",
-  "Reinforcements | Myths & Legends | #009 | Prestige I_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Mary | Myths & Legends | #184 | Prestige II_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)",
-  "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique: saltata per limite di tempo",
-  "Three Blind Mice | Myths & Legends | #002 | Prestige I_unique: saltata per limite di tempo",
-  "Baby Bear | Myths & Legends | #172 | Prestige I_unique: saltata per limite di tempo",
-  "Bullseye | Myths & Legends | #008 | Prestige I_unique: saltata per limite di tempo",
-  "Bigfoot | Myths & Legends | #077 | Prestige I_unique: saltata per limite di tempo",
-  "Galahad | Myths & Legends | #094 | Prestige I_unique: saltata per limite di tempo",
-  "Marian | Myths & Legends | #030 | Prestige I_unique: saltata per limite di tempo",
-  "Big Bad Wolf | Myths & Legends | #014 | Prestige I_unique: saltata per limite di tempo",
-  "Dark Omen | Myths & Legends | #017 | Prestige II_unique: saltata per limite di tempo",
-  "Piglet | Myths & Legends | #067 | Prestige I_unique: saltata per limite di tempo",
-  "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique: saltata per limite di tempo",
-  "Black Knight | Myths & Legends | #005 | Prestige I_unique: saltata per limite di tempo",
-  "Dracula | Myths & Legends | #209 | Prestige III_unique: saltata per limite di tempo",
-  "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique: saltata per limite di tempo",
-  "Dorothy | Myths & Legends | #203 | Prestige III_unique: saltata per limite di tempo",
-  "Huntsman | Myths & Legends | #012 | Prestige I_unique: saltata per limite di tempo"
+  "Kanga | Myths & Legends | #108 | Prestige I_unique: nessun dato a start=0 (Steam non ha restituito le inserzioni)"
  ],
  "warnings": []
 }
