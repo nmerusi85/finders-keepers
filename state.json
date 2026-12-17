@@ -1,4 +1,4 @@
-{"updated": "2026-12-17T04:00:43+00:00", "listings": {
+{"updated": "2026-12-17T05:06:15+00:00", "listings": {
 "1000292193794125836": {"c": 107, "card": "494995888341383027", "enh": false, "g": 4.5, "grade": "Grade 4.5", "h": "Scarecrow | Myths & Legends | #052 | Prestige I_unique", "id": "1000292193794125836", "n": "Scarecrow #052", "p": 1},
 "1001832742821616412": {"c": 100, "card": "490492288711190805", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1001832742821616412", "n": "Kanga #108", "p": 1},
 "1005455215958617900": {"c": 24610, "card": "504003087599535492", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "1005455215958617900", "n": "Rain of Arrows #107", "p": 1},
@@ -2333,7 +2333,6 @@
 "8800189903380683671": {"c": 4306, "card": "498373588070840832", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Banshee | Myths & Legends | #097 | Prestige I_unique", "id": "8800189903380683671", "n": "Banshee #097", "p": 1},
 "8801182504233617134": {"c": 98, "card": "517513886480416224", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "8801182504233617134", "n": "Kanga #108", "p": 1},
 "8801187823241353310": {"c": 1918, "card": "511884654676102763", "enh": false, "g": 6.5, "grade": "Grade 6.5", "h": "King Arthur | Myths & Legends | #199 | Prestige III_unique", "id": "8801187823241353310", "n": "King Arthur #199", "p": 3},
-"8803775793671036747": {"c": 170, "card": "506255521736828855", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Roo | Myths & Legends | #037 | Prestige I_unique", "id": "8803775793671036747", "n": "Roo #037", "p": 1},
 "8806459605910965663": {"c": 864, "card": "519765686305810970", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Boogeyman | Myths & Legends | #081 | Prestige II_unique", "id": "8806459605910965663", "n": "Boogeyman #081", "p": 2},
 "8811362664637239779": {"c": 64, "card": "496122056047662213", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Golden Egg | Myths & Legends | #022 | Prestige I_unique", "id": "8811362664637239779", "n": "Golden Egg #022", "p": 1},
 "8812681343402265452": {"c": 536, "card": "514136186767153883", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "8812681343402265452", "n": "Rain of Arrows #107", "p": 1},
