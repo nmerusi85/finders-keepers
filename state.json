@@ -1,4 +1,4 @@
-{"updated": "2026-12-18T22:26:30+00:00", "listings": {
+{"updated": "2026-12-18T23:23:54+00:00", "listings": {
 "1001832742821616412": {"c": 100, "card": "490492288711190805", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1001832742821616412", "n": "Kanga #108", "p": 1},
 "1005455215958617900": {"c": 24575, "card": "504003087599535492", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "1005455215958617900", "n": "Rain of Arrows #107", "p": 1},
 "1019014193592654899": {"c": 72, "card": "490492556507084711", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "1019014193592654899", "n": "Huntsman #012", "p": 1},
@@ -230,7 +230,6 @@
 "1806343256292720334": {"c": 16027, "card": "498373588062161137", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Merlin | Myths & Legends | #205 | Prestige II_unique", "id": "1806343256292720334", "n": "Merlin #205", "p": 2},
 "1808415978970297717": {"c": 39, "card": "515262354460410708", "enh": false, "g": 7.0, "grade": "Grade 7", "h": "Aladdin | Myths & Legends | #028 | Prestige I_unique", "id": "1808415978970297717", "n": "Aladdin #028", "p": 1},
 "181143680813316598": {"c": 17250, "card": "491618456327677205", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Banshee | Myths & Legends | #097 | Prestige I_unique", "id": "181143680813316598", "n": "Banshee #097", "p": 1},
-"1818604409404620447": {"c": 4168, "card": "510758754789822095", "enh": false, "g": 2.5, "grade": "Grade 2.5", "h": "Boitata | Myths & Legends | #120 | Prestige II_unique", "id": "1818604409404620447", "n": "Boitata #120", "p": 2},
 "1819532581872264458": {"c": 319, "card": "513010554554497010", "enh": false, "g": 8.0, "grade": "Grade 8", "h": "Boogeyman | Myths & Legends | #081 | Prestige II_unique", "id": "1819532581872264458", "n": "Boogeyman #081", "p": 2},
 "1820897109181843462": {"c": 800, "card": "504003087602450689", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Mothman | Myths & Legends | #079 | Prestige I_unique", "id": "1820897109181843462", "n": "Mothman #079", "p": 1},
 "1824949011165288572": {"c": 3205, "card": "551291611679639151", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Dracula | Myths & Legends | #209 | Prestige III_unique", "id": "1824949011165288572", "n": "Dracula #209", "p": 3},
@@ -932,7 +931,7 @@
 "4118849636008224265": {"c": 86, "card": "516388254323238768", "enh": false, "g": 5.5, "grade": "Grade 5.5", "h": "Three Blind Mice | Myths & Legends | #002 | Prestige I_unique", "id": "4118849636008224265", "n": "Three Blind Mice #002", "p": 1},
 "4120721147034772983": {"c": 3307, "card": "510758487046368337", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Banshee | Myths & Legends | #097 | Prestige I_unique", "id": "4120721147034772983", "n": "Banshee #097", "p": 1},
 "4122640942982694020": {"c": 161, "card": "507380787332056726", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Sandman | Myths & Legends | #083 | Prestige I_unique", "id": "4122640942982694020", "n": "Sandman #083", "p": 1},
-"4122756797906638455": {"c": 1251, "card": "519765954067364108", "enh": false, "g": 1.5, "grade": "Grade 1.5", "h": "Galahad | Myths & Legends | #094 | Prestige I_unique", "id": "4122756797906638455", "n": "Galahad #094", "p": 1},
+"4122756797906638455": {"c": 962, "card": "519765954067364108", "enh": false, "g": 1.5, "grade": "Grade 1.5", "h": "Galahad | Myths & Legends | #094 | Prestige I_unique", "id": "4122756797906638455", "n": "Galahad #094", "p": 1},
 "4122863705864909779": {"c": 6412, "card": "496121788249615434", "enh": false, "g": 1.0, "grade": "Grade 1", "h": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique", "id": "4122863705864909779", "n": "Legion of the Dead #200", "p": 1},
 "412563336130976990": {"c": 34, "card": "493870256207715794", "enh": false, "g": 6.5, "grade": "Grade 6.5", "h": "Aladdin | Myths & Legends | #028 | Prestige I_unique", "id": "412563336130976990", "n": "Aladdin #028", "p": 1},
 "4126155070268473114": {"c": 2999, "card": "491618188630350753", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Bullseye | Myths & Legends | #008 | Prestige I_unique", "id": "4126155070268473114", "n": "Bullseye #008", "p": 1},
@@ -1852,6 +1851,7 @@
 "7186637232591262793": {"c": 181, "card": "491618188627647054", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "7186637232591262793", "n": "Huntsman #012", "p": 1},
 "7187701300514322523": {"c": 212, "card": "497247955859437706", "enh": false, "g": 7.0, "grade": "Grade 7", "h": "Dark Omen | Myths & Legends | #017 | Prestige II_unique", "id": "7187701300514322523", "n": "Dark Omen #017", "p": 2},
 "71900978026416162": {"c": 96, "card": "500625387882503325", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Scarecrow | Myths & Legends | #052 | Prestige I_unique", "id": "71900978026416162", "n": "Scarecrow #052", "p": 1},
+"7194792306827219355": {"c": 2456, "card": "510758754789822095", "enh": false, "g": 2.5, "grade": "Grade 2.5", "h": "Boitata | Myths & Legends | #120 | Prestige II_unique", "id": "7194792306827219355", "n": "Boitata #120", "p": 2},
 "7194922448119495155": {"c": 3726, "card": "511885021271487589", "enh": false, "g": 1.0, "grade": "Grade 1", "h": "Roo | Myths & Legends | #037 | Prestige I_unique", "id": "7194922448119495155", "n": "Roo #037", "p": 1},
 "7196406373279766066": {"c": 322, "card": "511884654676103138", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Baby Bear | Myths & Legends | #172 | Prestige I_unique", "id": "7196406373279766066", "n": "Baby Bear #172", "p": 1},
 "7207522679116044512": {"c": 3723, "card": "513010554557106033", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "7207522679116044512", "n": "Kanga #108", "p": 1},
