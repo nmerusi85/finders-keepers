@@ -1,4 +1,4 @@
-{"updated": "2026-12-19T16:26:39+00:00", "listings": {
+{"updated": "2026-12-19T17:25:32+00:00", "listings": {
 "1001832742821616412": {"c": 99, "card": "490492288711190805", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1001832742821616412", "n": "Kanga #108", "p": 1},
 "1005455215958617900": {"c": 24575, "card": "504003087599535492", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "1005455215958617900", "n": "Rain of Arrows #107", "p": 1},
 "1019014193592654899": {"c": 72, "card": "490492556507084711", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "1019014193592654899", "n": "Huntsman #012", "p": 1},
@@ -386,7 +386,6 @@
 "2297997209691733735": {"c": 3072, "card": "504003087616593442", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique", "id": "2297997209691733735", "n": "Legion of the Dead #200", "p": 1},
 "2308192612537350348": {"c": 415, "card": "506254887425976323", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Fairy Godmother | Myths & Legends | #015 | Prestige I_unique", "id": "2308192612537350348", "n": "Fairy Godmother #015", "p": 1},
 "2314492134208143296": {"c": 122, "card": "511884386939808544", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Mary | Myths & Legends | #184 | Prestige II_unique", "id": "2314492134208143296", "n": "Mary #184", "p": 2},
-"2316132887004062362": {"c": 39, "card": "504003087594280062", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "2316132887004062362", "n": "Rain of Arrows #107", "p": 1},
 "2318552190768366183": {"c": 1203, "card": "492744356277243086", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Mulan | Myths & Legends | #207 | Prestige III_unique", "id": "2318552190768366183", "n": "Mulan #207", "p": 3},
 "2331525154266905294": {"c": 2088, "card": "514136186760445357", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Dorothy | Myths & Legends | #203 | Prestige III_unique", "id": "2331525154266905294", "n": "Dorothy #203", "p": 3},
 "2332069674000671358": {"c": 513, "card": "510758487054282687", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Wicked Stepmother | Myths & Legends | #210 | Prestige II_unique", "id": "2332069674000671358", "n": "Wicked Stepmother #210", "p": 2},
@@ -1835,6 +1834,7 @@
 "7087167086378252988": {"c": 200, "card": "417309523807688439", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Roo | Myths & Legends | #037 | Prestige I_unique", "id": "7087167086378252988", "n": "Roo #037", "p": 1},
 "7088284659677491579": {"c": 181, "card": "491618456329192131", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Queen of Hearts | Myths & Legends | #211 | Prestige II_unique", "id": "7088284659677491579", "n": "Queen of Hearts #211", "p": 2},
 "7089546102309971145": {"c": 244, "card": "490492288710301393", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "7089546102309971145", "n": "Huntsman #012", "p": 1},
+"709500218922543767": {"c": 578, "card": "518640513082705355", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Mummy | Myths & Legends | #018 | Prestige II_unique", "id": "709500218922543767", "n": "Mummy #018", "p": 2},
 "7100519572739663738": {"c": 35, "card": "506255521736605206", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Marian | Myths & Legends | #030 | Prestige I_unique", "id": "7100519572739663738", "n": "Marian #030", "p": 1},
 "7102411899283002090": {"c": 60, "card": "492744356275402541", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Baby Bear | Myths & Legends | #172 | Prestige I_unique", "id": "7102411899283002090", "n": "Baby Bear #172", "p": 1},
 "7103197365470031120": {"c": 170, "card": "500625387889568114", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Sandman | Myths & Legends | #083 | Prestige I_unique", "id": "7103197365470031120", "n": "Sandman #083", "p": 1},
