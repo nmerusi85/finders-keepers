@@ -1,4 +1,4 @@
-{"updated": "2026-12-19T14:49:38+00:00", "listings": {
+{"updated": "2026-12-19T15:23:47+00:00", "listings": {
 "1001832742821616412": {"c": 99, "card": "490492288711190805", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1001832742821616412", "n": "Kanga #108", "p": 1},
 "1005455215958617900": {"c": 24575, "card": "504003087599535492", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "1005455215958617900", "n": "Rain of Arrows #107", "p": 1},
 "1019014193592654899": {"c": 72, "card": "490492556507084711", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "1019014193592654899", "n": "Huntsman #012", "p": 1},
@@ -82,7 +82,7 @@
 "1305320537598182274": {"c": 157, "card": "508506955040844597", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Golden Egg | Myths & Legends | #022 | Prestige I_unique", "id": "1305320537598182274", "n": "Golden Egg #022", "p": 1},
 "1305726871632882122": {"c": 588, "card": "510759121365910891", "enh": false, "g": 1.5, "grade": "Grade 1.5", "h": "Aladdin | Myths & Legends | #028 | Prestige I_unique", "id": "1305726871632882122", "n": "Aladdin #028", "p": 1},
 "1306313204808245382": {"c": 181, "card": "494995888341814667", "enh": false, "g": 6.0, "grade": "Grade 6", "h": "Wicked Stepmother | Myths & Legends | #210 | Prestige II_unique", "id": "1306313204808245382", "n": "Wicked Stepmother #210", "p": 2},
-"1311114265365822115": {"c": 588, "card": "501751287799201616", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique", "id": "1311114265365822115", "n": "Stroke of Midnight #069", "p": 2},
+"1311114265365822115": {"c": 450, "card": "501751287799201616", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Stroke of Midnight | Myths & Legends | #069 | Prestige II_unique", "id": "1311114265365822115", "n": "Stroke of Midnight #069", "p": 2},
 "1313376484581760801": {"c": 535, "card": "517513886488474888", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Banshee | Myths & Legends | #097 | Prestige I_unique", "id": "1313376484581760801", "n": "Banshee #097", "p": 1},
 "1314730168930691454": {"c": 880, "card": "492744356276718012", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Mummy | Myths & Legends | #018 | Prestige II_unique", "id": "1314730168930691454", "n": "Mummy #018", "p": 2},
 "1321796308795846579": {"c": 1228, "card": "509632587143027433", "enh": false, "g": 6.5, "grade": "Grade 6.5", "h": "King Arthur | Myths & Legends | #199 | Prestige III_unique", "id": "1321796308795846579", "n": "King Arthur #199", "p": 3},
@@ -1868,7 +1868,7 @@
 "7186637232591262793": {"c": 170, "card": "491618188627647054", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "7186637232591262793", "n": "Huntsman #012", "p": 1},
 "7187701300514322523": {"c": 212, "card": "497247955859437706", "enh": false, "g": 7.0, "grade": "Grade 7", "h": "Dark Omen | Myths & Legends | #017 | Prestige II_unique", "id": "7187701300514322523", "n": "Dark Omen #017", "p": 2},
 "71900978026416162": {"c": 96, "card": "500625387882503325", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Scarecrow | Myths & Legends | #052 | Prestige I_unique", "id": "71900978026416162", "n": "Scarecrow #052", "p": 1},
-"7194922448119495155": {"c": 2801, "card": "511885021271487589", "enh": false, "g": 1.0, "grade": "Grade 1", "h": "Roo | Myths & Legends | #037 | Prestige I_unique", "id": "7194922448119495155", "n": "Roo #037", "p": 1},
+"7194922448119495155": {"c": 1788, "card": "511885021271487589", "enh": false, "g": 1.0, "grade": "Grade 1", "h": "Roo | Myths & Legends | #037 | Prestige I_unique", "id": "7194922448119495155", "n": "Roo #037", "p": 1},
 "7196406373279766066": {"c": 322, "card": "511884654676103138", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Baby Bear | Myths & Legends | #172 | Prestige I_unique", "id": "7196406373279766066", "n": "Baby Bear #172", "p": 1},
 "7207522679116044512": {"c": 3726, "card": "513010554557106033", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "7207522679116044512", "n": "Kanga #108", "p": 1},
 "7212050207198026112": {"c": 100, "card": "502877455395578458", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Mothman | Myths & Legends | #079 | Prestige I_unique", "id": "7212050207198026112", "n": "Mothman #079", "p": 1},
