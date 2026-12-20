@@ -1,4 +1,4 @@
-{"updated": "2026-12-20T11:49:34+00:00", "listings": {
+{"updated": "2026-12-20T12:21:52+00:00", "listings": {
 "1001832742821616412": {"c": 99, "card": "490492288711190805", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1001832742821616412", "n": "Kanga #108", "p": 1},
 "1003830266842069908": {"c": 800, "card": "238291687844455657", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Glinda | Myths & Legends | #095 | Prestige I_unique", "id": "1003830266842069908", "n": "Glinda #095", "p": 1},
 "1005455215958617900": {"c": 24575, "card": "504003087599535492", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "1005455215958617900", "n": "Rain of Arrows #107", "p": 1},
@@ -2089,6 +2089,7 @@
 "78226959756323370": {"c": 268, "card": "508506955040366579", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Roo | Myths & Legends | #037 | Prestige I_unique", "id": "78226959756323370", "n": "Roo #037", "p": 1},
 "7823675901911110750": {"c": 375, "card": "509632587129184176", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Reinforcements | Myths & Legends | #009 | Prestige I_unique", "id": "7823675901911110750", "n": "Reinforcements #009", "p": 1},
 "7828303107886339091": {"c": 72, "card": "490492556505928190", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "7828303107886339091", "n": "Kanga #108", "p": 1},
+"7830527694339633672": {"c": 29, "card": "238291687844817055", "enh": false, "g": 7.0, "grade": "Grade 7", "h": "Glinda | Myths & Legends | #095 | Prestige I_unique", "id": "7830527694339633672", "n": "Glinda #095", "p": 1},
 "7832391882373203770": {"c": 2085, "card": "514136186756047881", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Banshee | Myths & Legends | #097 | Prestige I_unique", "id": "7832391882373203770", "n": "Banshee #097", "p": 1},
 "7842994033618600315": {"c": 2136, "card": "499499755746633630", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Three Blind Mice | Myths & Legends | #002 | Prestige I_unique", "id": "7842994033618600315", "n": "Three Blind Mice #002", "p": 1},
 "7843910511683631574": {"c": 783, "card": "509632854860987484", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Dracula | Myths & Legends | #209 | Prestige III_unique", "id": "7843910511683631574", "n": "Dracula #209", "p": 3},
