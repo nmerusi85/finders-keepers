@@ -1,4 +1,4 @@
-{"updated": "2026-12-20T03:00:16+00:00", "listings": {
+{"updated": "2026-12-20T04:00:27+00:00", "listings": {
 "1001832742821616412": {"c": 99, "card": "490492288711190805", "enh": false, "g": 5.0, "grade": "Grade 5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1001832742821616412", "n": "Kanga #108", "p": 1},
 "1005455215958617900": {"c": 24575, "card": "504003087599535492", "enh": true, "g": 10.0, "grade": "Grade 10 Enhanced", "h": "Rain of Arrows | Myths & Legends | #107 | Prestige I_unique", "id": "1005455215958617900", "n": "Rain of Arrows #107", "p": 1},
 "1019014193592654899": {"c": 72, "card": "490492556507084711", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "1019014193592654899", "n": "Huntsman #012", "p": 1},
@@ -69,6 +69,7 @@
 "1291074245072950103": {"c": 267, "card": "513010554555806652", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique", "id": "1291074245072950103", "n": "Legion of the Dead #200", "p": 1},
 "1292312854339502594": {"c": 5812, "card": "511884386949950949", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1292312854339502594", "n": "Kanga #108", "p": 1},
 "1293037791400898126": {"c": 491, "card": "496121788246449987", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Three Blind Mice | Myths & Legends | #002 | Prestige I_unique", "id": "1293037791400898126", "n": "Three Blind Mice #002", "p": 1},
+"1295879879980327847": {"c": 1382, "card": "490492288723275267", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Glinda | Myths & Legends | #095 | Prestige I_unique", "id": "1295879879980327847", "n": "Glinda #095", "p": 1},
 "1298260910756055693": {"c": 1840, "card": "492744088529433409", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Van Helsing | Myths & Legends | #213 | Prestige III_unique", "id": "1298260910756055693", "n": "Van Helsing #213", "p": 3},
 "1298555475379446655": {"c": 221, "card": "509632854862776738", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Sandman | Myths & Legends | #083 | Prestige I_unique", "id": "1298555475379446655", "n": "Sandman #083", "p": 1},
 "1299548052752045007": {"c": 800, "card": "508506687224432007", "enh": false, "g": 1.5, "grade": "Grade 1.5", "h": "Kanga | Myths & Legends | #108 | Prestige I_unique", "id": "1299548052752045007", "n": "Kanga #108", "p": 1},
@@ -240,7 +241,6 @@
 "189985435112690838": {"c": 47, "card": "494996156133816681", "enh": false, "g": 7.5, "grade": "Grade 7.5", "h": "Galahad | Myths & Legends | #094 | Prestige I_unique", "id": "189985435112690838", "n": "Galahad #094", "p": 1},
 "1900778199216731470": {"c": 614, "card": "509632587142490063", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Bandersnatch | Myths & Legends | #159 | Prestige I_unique", "id": "1900778199216731470", "n": "Bandersnatch #159", "p": 1},
 "1901663604144371731": {"c": 100, "card": "491618456329784742", "enh": false, "g": 8.5, "grade": "Grade 8.5", "h": "Trash for Treasure | Myths & Legends | #060 | Prestige II_unique", "id": "1901663604144371731", "n": "Trash for Treasure #060", "p": 2},
-"190367362820425460": {"c": 214, "card": "565928309169043247", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Fairy Godmother | Myths & Legends | #015 | Prestige I_unique", "id": "190367362820425460", "n": "Fairy Godmother #015", "p": 1},
 "1904933129275159124": {"c": 1603, "card": "511884386955875410", "enh": false, "g": 8.0, "grade": "Grade 8", "h": "Three Blind Mice | Myths & Legends | #002 | Prestige I_unique", "id": "1904933129275159124", "n": "Three Blind Mice #002", "p": 1},
 "1905502513056544166": {"c": 461, "card": "565928309167592053", "enh": false, "g": 7.0, "grade": "Grade 7", "h": "Dorothy | Myths & Legends | #203 | Prestige III_unique", "id": "1905502513056544166", "n": "Dorothy #203", "p": 3},
 "1908216705226063309": {"c": 214, "card": "516388254323042394", "enh": false, "g": 9.5, "grade": "Grade 9.5", "h": "Glinda | Myths & Legends | #095 | Prestige I_unique", "id": "1908216705226063309", "n": "Glinda #095", "p": 1},
@@ -1673,6 +1673,7 @@
 "6682661700420221702": {"c": 748, "card": "279949984396439641", "enh": false, "g": 1.5, "grade": "Grade 1.5", "h": "Bandersnatch | Myths & Legends | #159 | Prestige I_unique", "id": "6682661700420221702", "n": "Bandersnatch #159", "p": 1},
 "6683953506885901151": {"c": 428, "card": "513010286865956766", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Scarecrow | Myths & Legends | #052 | Prestige I_unique", "id": "6683953506885901151", "n": "Scarecrow #052", "p": 1},
 "6688788166317618740": {"c": 30, "card": "502877455395584076", "enh": false, "g": 9.0, "grade": "Grade 9", "h": "Huntsman | Myths & Legends | #012 | Prestige I_unique", "id": "6688788166317618740", "n": "Huntsman #012", "p": 1},
+"6691925280417659379": {"c": 30, "card": "580565010301558801", "enh": false, "g": 5.5, "grade": "Grade 5.5", "h": "Glinda | Myths & Legends | #095 | Prestige I_unique", "id": "6691925280417659379", "n": "Glinda #095", "p": 1},
 "6698772586862992511": {"c": 1924, "card": "499499755749740527", "enh": false, "g": 10.0, "grade": "Grade 10", "h": "Legion of the Dead | Myths & Legends | #200 | Prestige I_unique", "id": "6698772586862992511", "n": "Legion of the Dead #200", "p": 1},
 "6706267687872319913": {"c": 4810, "card": "496122056047767006", "enh": false, "g": 1.0, "grade": "Grade 1", "h": "Galahad | Myths & Legends | #094 | Prestige I_unique", "id": "6706267687872319913", "n": "Galahad #094", "p": 1},
 "6708415637357938430": {"c": 32, "card": "279949735717345349", "enh": false, "g": 6.5, "grade": "Grade 6.5", "h": "Glinda | Myths & Legends | #095 | Prestige I_unique", "id": "6708415637357938430", "n": "Glinda #095", "p": 1},
